@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "macys.com:2026-11-28T14:13:33.013Z:access:NO_DATA",
+        "evidence_id": "macys.com:2026-11-29T14:17:12.323Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "macys.com:2026-11-28T14:13:33.013Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "macys.com:2026-11-29T14:17:12.323Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "macys.com:2026-11-28T14:13:33.013Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "macys.com:2026-11-29T14:17:12.323Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-11-28T14:13:32.995Z",
+      "feed_checked_at": "2026-11-29T14:17:12.311Z",
       "listed_on": [],
-      "domain_age_days": 11982,
+      "domain_age_days": 11983,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/macys.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-11-28T14:13:33.013Z",
+    "generated_at": "2026-11-29T14:17:12.323Z",
     "signature": null,
-    "expires_at": "2026-11-29T14:13:33.013Z"
+    "expires_at": "2026-11-30T14:17:12.323Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "sxrQELkdZuPmeUUJHqcntYELAllr3sdgtn6dqCqs9tCT93MHgQIhZas7ht-QIAcV61GyuAkr3X4mUGlSGJWuBA",
-    "generated_at": "2026-11-28T14:13:33.013Z",
-    "expires_at": "2026-11-29T14:13:33.013Z"
+    "sig": "7-kEDPACI3Cf0vDzo1jpBpcKOvCou3gtoBWuCOBeg4cD6ypuTNh7glJ7FVaGUPdgLZ1Mso4-NCIcy3Q4zXb2DQ",
+    "generated_at": "2026-11-29T14:17:12.323Z",
+    "expires_at": "2026-11-30T14:17:12.323Z"
   }
 }

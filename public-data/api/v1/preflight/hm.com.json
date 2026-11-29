@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "hm.com:2026-11-28T14:13:33.013Z:access:ACCESS_BLOCKED",
+        "evidence_id": "hm.com:2026-11-29T14:17:12.323Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "hm.com:2026-11-28T14:13:33.013Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "hm.com:2026-11-29T14:17:12.323Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "hm.com:2026-11-28T14:13:33.013Z:access:NO_DATA",
+        "evidence_id": "hm.com:2026-11-29T14:17:12.323Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "hm.com:2026-11-28T14:13:33.013Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "hm.com:2026-11-29T14:17:12.323Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "hm.com:2026-11-28T14:13:33.013Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "hm.com:2026-11-29T14:17:12.323Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-11-28T14:13:33.013Z",
+        "checked_at": "2026-11-29T14:17:12.323Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,9 +64,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-11-28T14:13:32.995Z",
+      "feed_checked_at": "2026-11-29T14:17:12.311Z",
       "listed_on": [],
-      "domain_age_days": 10606,
+      "domain_age_days": 10607,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/hm.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-11-28T14:13:33.013Z",
+    "generated_at": "2026-11-29T14:17:12.323Z",
     "signature": null,
-    "expires_at": "2026-11-29T14:13:33.013Z"
+    "expires_at": "2026-11-30T14:17:12.323Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "az83yQpVtDSVJW50rIJuELC1WvWfFNQJVV_DvvTCU5Heh4rzQjYjSw66oJLeezQfZY93WFDt0y8c7tbKQk9jBA",
-    "generated_at": "2026-11-28T14:13:33.013Z",
-    "expires_at": "2026-11-29T14:13:33.013Z"
+    "sig": "Uw08MjhY0NOLu8BLiyMrGSXwyI7xqVwjvQG9vVgTx3PuTbcgwBnY0heYZzAuoWTuJbfEiSd4fYlMl2jC36ZHCg",
+    "generated_at": "2026-11-29T14:17:12.323Z",
+    "expires_at": "2026-11-30T14:17:12.323Z"
   }
 }
