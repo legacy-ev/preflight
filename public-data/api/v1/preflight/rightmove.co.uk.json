@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "rightmove.co.uk:2026-11-29T14:17:12.323Z:access:NO_DATA",
+        "evidence_id": "rightmove.co.uk:2026-11-30T16:57:15.299Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-11-29T14:17:12.323Z",
+        "checked_at": "2026-11-30T16:57:15.299Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "rightmove.co.uk:2026-11-29T14:17:12.323Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "rightmove.co.uk:2026-11-30T16:57:15.299Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-11-29T14:17:12.323Z",
+        "checked_at": "2026-11-30T16:57:15.299Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "rightmove.co.uk:2026-11-29T14:17:12.323Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "rightmove.co.uk:2026-11-30T16:57:15.299Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-11-29T14:17:12.323Z",
+        "checked_at": "2026-11-30T16:57:15.299Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-11-29T14:17:12.311Z",
+      "feed_checked_at": "2026-11-30T16:57:15.269Z",
       "listed_on": [],
-      "domain_age_days": 9944,
+      "domain_age_days": 9945,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/rightmove.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-11-29T14:17:12.323Z",
+    "generated_at": "2026-11-30T16:57:15.299Z",
     "signature": null,
-    "expires_at": "2026-11-30T14:17:12.323Z"
+    "expires_at": "2026-12-01T16:57:15.299Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "BH2CwCuohZz7V0o1M7mwIzItcqTOU0P2wO3DA3BNHmHTQ7jv62oBdSPJ6rj_QLmeyTJQkqnJT3SZk3HRwYneAw",
-    "generated_at": "2026-11-29T14:17:12.323Z",
-    "expires_at": "2026-11-30T14:17:12.323Z"
+    "sig": "1S-m0FyTOVvwDsYcNpyDtufWG8wGjUEzpQF3xsVvl4mtfHXpwkE6NIBlG97aY2HE5CFf30tqA_Q-mtD67__mBA",
+    "generated_at": "2026-11-30T16:57:15.299Z",
+    "expires_at": "2026-12-01T16:57:15.299Z"
   }
 }
