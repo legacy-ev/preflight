@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "tesco.com:2026-11-30T16:57:15.299Z:access:ACCESS_BLOCKED",
+        "evidence_id": "tesco.com:2026-12-01T23:54:32.431Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-11-30T16:57:15.299Z",
+        "checked_at": "2026-12-01T23:54:32.431Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "tesco.com:2026-11-30T16:57:15.299Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "tesco.com:2026-12-01T23:54:32.431Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-11-30T16:57:15.299Z",
+        "checked_at": "2026-12-01T23:54:32.431Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "tesco.com:2026-11-30T16:57:15.299Z:access:NO_DATA",
+        "evidence_id": "tesco.com:2026-12-01T23:54:32.431Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-11-30T16:57:15.299Z",
+        "checked_at": "2026-12-01T23:54:32.431Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "tesco.com:2026-11-30T16:57:15.299Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "tesco.com:2026-12-01T23:54:32.431Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-11-30T16:57:15.299Z",
+        "checked_at": "2026-12-01T23:54:32.431Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "tesco.com:2026-11-30T16:57:15.299Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "tesco.com:2026-12-01T23:54:32.431Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-11-30T16:57:15.299Z",
+        "checked_at": "2026-12-01T23:54:32.431Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,9 +64,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-11-30T16:57:15.269Z",
+      "feed_checked_at": "2026-12-01T23:54:32.405Z",
       "listed_on": [],
-      "domain_age_days": 11668,
+      "domain_age_days": 11669,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/tesco.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-11-30T16:57:15.299Z",
+    "generated_at": "2026-12-01T23:54:32.431Z",
     "signature": null,
-    "expires_at": "2026-12-01T16:57:15.299Z"
+    "expires_at": "2026-12-02T23:54:32.431Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "FZpWvvo3F6PS-iGN5qk5CXLg4yUiPkYMJN2ongwrwdSwBarfU2eQVoK7HL55gm17uOl7FjwZd2pqX_aEQPMtCw",
-    "generated_at": "2026-11-30T16:57:15.299Z",
-    "expires_at": "2026-12-01T16:57:15.299Z"
+    "sig": "ycn1Grh205dFcFkYAAN1r4xFcPaN8kvMrYCrgPi84Mhb82efvCbUodBVEmrIuMIuo2z5pWE_NmFsnnSMfa3tCQ",
+    "generated_at": "2026-12-01T23:54:32.431Z",
+    "expires_at": "2026-12-02T23:54:32.431Z"
   }
 }
