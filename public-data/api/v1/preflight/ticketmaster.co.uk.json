@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "ticketmaster.co.uk:2026-12-03T05:03:05.325Z:access:NO_DATA",
+        "evidence_id": "ticketmaster.co.uk:2026-12-04T05:58:43.112Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "ticketmaster.co.uk:2026-12-03T05:03:05.325Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "ticketmaster.co.uk:2026-12-04T05:58:43.112Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "ticketmaster.co.uk:2026-12-03T05:03:05.325Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "ticketmaster.co.uk:2026-12-04T05:58:43.112Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-03T05:03:05.307Z",
+      "feed_checked_at": "2026-12-04T05:58:43.091Z",
       "listed_on": [],
-      "domain_age_days": 11048,
+      "domain_age_days": 11049,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/ticketmaster.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-03T05:03:05.325Z",
+    "generated_at": "2026-12-04T05:58:43.112Z",
     "signature": null,
-    "expires_at": "2026-12-04T05:03:05.325Z"
+    "expires_at": "2026-12-05T05:58:43.112Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "FYK0l38vcGfU-JVXaKfSyvE5FsuFD5D0fCunvGzgLmJAtYhaJ3ZivfC_oRs2Bsq3CVKSvqswlpW2kLj5AIHuAQ",
-    "generated_at": "2026-12-03T05:03:05.325Z",
-    "expires_at": "2026-12-04T05:03:05.325Z"
+    "sig": "B9Y34aui26ugMQrMU2lbEFycxG6OYvenj-LjTRAEn16qMYj6yu2RhBlWI-D9liCjOmC-08BhwJT13XYcelGgDg",
+    "generated_at": "2026-12-04T05:58:43.112Z",
+    "expires_at": "2026-12-05T05:58:43.112Z"
   }
 }

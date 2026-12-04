@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "airbnb.com:2026-12-03T05:03:05.325Z:access:NO_DATA",
+        "evidence_id": "airbnb.com:2026-12-04T05:58:43.112Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "airbnb.com:2026-12-03T05:03:05.325Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "airbnb.com:2026-12-04T05:58:43.112Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "airbnb.com:2026-12-03T05:03:05.325Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "airbnb.com:2026-12-04T05:58:43.112Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-03T05:03:05.307Z",
+      "feed_checked_at": "2026-12-04T05:58:43.091Z",
       "listed_on": [],
-      "domain_age_days": 6693,
+      "domain_age_days": 6694,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/airbnb.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-03T05:03:05.325Z",
+    "generated_at": "2026-12-04T05:58:43.112Z",
     "signature": null,
-    "expires_at": "2026-12-04T05:03:05.325Z"
+    "expires_at": "2026-12-05T05:58:43.112Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "7dXAPH3n-31p0rXXQ-ppX5q3UPF4F6138Fv_3QPc__-ypM41NAfuKKzMBf04HA7zHQK5j8sKQUUgLdKwt3xfDw",
-    "generated_at": "2026-12-03T05:03:05.325Z",
-    "expires_at": "2026-12-04T05:03:05.325Z"
+    "sig": "ri4RMk0WUVYJ_7L8aX0zFSV3jcbYNYJ2ebda4q4n3cKBWXL1v3UwGWD2e11phEJPFyID9B9RhGVHSMdnsFlVDQ",
+    "generated_at": "2026-12-04T05:58:43.112Z",
+    "expires_at": "2026-12-05T05:58:43.112Z"
   }
 }

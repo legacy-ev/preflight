@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "shein.com:2026-12-03T05:03:05.325Z:access:NO_DATA",
+        "evidence_id": "shein.com:2026-12-04T05:58:43.112Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "shein.com:2026-12-03T05:03:05.325Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "shein.com:2026-12-04T05:58:43.112Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "shein.com:2026-12-03T05:03:05.325Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "shein.com:2026-12-04T05:58:43.112Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-03T05:03:05.325Z",
+        "checked_at": "2026-12-04T05:58:43.112Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-03T05:03:05.307Z",
+      "feed_checked_at": "2026-12-04T05:58:43.091Z",
       "listed_on": [],
-      "domain_age_days": 10548,
+      "domain_age_days": 10549,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/shein.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-03T05:03:05.325Z",
+    "generated_at": "2026-12-04T05:58:43.112Z",
     "signature": null,
-    "expires_at": "2026-12-04T05:03:05.325Z"
+    "expires_at": "2026-12-05T05:58:43.112Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "SvQDIqezNoK6UualFFElZJqrVqHR_YVu0dI1y8qeQnXsjLWaELyMY3Of6J4WuV9wjiaYsyXog1EDYphekgwtBA",
-    "generated_at": "2026-12-03T05:03:05.325Z",
-    "expires_at": "2026-12-04T05:03:05.325Z"
+    "sig": "_fxOPqhPzRiY06B3_o83UbiYRVzY6ANIT7FmtMU1W28CUZUVyI9fJsVbA9YKNt_18qiJVGDXAYE9hjBu4-1nDQ",
+    "generated_at": "2026-12-04T05:58:43.112Z",
+    "expires_at": "2026-12-05T05:58:43.112Z"
   }
 }

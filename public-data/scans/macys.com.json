@@ -1,30 +1,30 @@
 {
   "domain": "macys.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-03T05:03:05.325Z",
+  "checked_at": "2026-12-04T05:58:43.112Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-03T05:03:05.325Z",
+    "checked_at": "2026-12-04T05:58:43.112Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 11987,
+    "domain_age_days": 11988,
     "lookalike_of": null,
     "rdap": {
       "status": "ok",
       "http_status": 200,
-      "domain_age_days": 11987,
-      "checked_at": "2026-12-03T05:03:05.325Z"
+      "domain_age_days": 11988,
+      "checked_at": "2026-12-04T05:58:43.112Z"
     },
-    "feed_checked_at": "2026-12-03T05:03:05.307Z",
+    "feed_checked_at": "2026-12-04T05:58:43.091Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2026-12-03T05:03:05.325Z",
+    "checked_at": "2026-12-04T05:58:43.112Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 301,
@@ -41,14 +41,14 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 53,
+      "latency_ms": 183,
       "headers": {
         "server": {
           "value": "AkamaiGHost",
           "untrusted_evidence": true
         },
         "akamai-grn": {
-          "value": "0.c8b52e17.1796274221.8c4495cc",
+          "value": "0.72743617.1796363959.9f638b8a",
           "untrusted_evidence": true
         }
       }
@@ -56,7 +56,7 @@
     "request_count": 1
   },
   "route": {
-    "checked_at": "2026-12-03T05:03:05.325Z",
+    "checked_at": "2026-12-04T05:58:43.112Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -64,13 +64,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-03T05:03:05.325Z",
+    "checked_at": "2026-12-04T05:58:43.112Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-03T05:03:05.325Z",
+    "checked_at": "2026-12-04T05:58:43.112Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 30,
@@ -88,7 +88,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "aborted_safety",
-      "attempted_at": "2026-12-03T05:03:05.325Z",
+      "attempted_at": "2026-12-04T05:58:43.112Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -98,10 +98,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-03T05:03:47.515Z",
+  "finished_at": "2026-12-04T05:59:25.570Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-03T05:03:05.325Z",
+      "checked_at": "2026-12-04T05:58:43.112Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 30,
@@ -116,8 +116,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "macys.com:2026-12-03T05:03:05.325Z:access:NO_DATA": {
-      "checked_at": "2026-12-03T05:03:05.325Z",
+    "macys.com:2026-12-04T05:58:43.112Z:access:NO_DATA": {
+      "checked_at": "2026-12-04T05:58:43.112Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 301,
@@ -134,56 +134,56 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 53,
+        "latency_ms": 183,
         "headers": {
           "server": {
             "value": "AkamaiGHost",
             "untrusted_evidence": true
           },
           "akamai-grn": {
-            "value": "0.c8b52e17.1796274221.8c4495cc",
+            "value": "0.72743617.1796363959.9f638b8a",
             "untrusted_evidence": true
           }
         }
       },
       "request_count": 1
     },
-    "macys.com:2026-12-03T05:03:05.325Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2026-12-03T05:03:05.325Z",
+    "macys.com:2026-12-04T05:58:43.112Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-04T05:58:43.112Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 11987,
+      "domain_age_days": 11988,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 11987,
-        "checked_at": "2026-12-03T05:03:05.325Z"
+        "domain_age_days": 11988,
+        "checked_at": "2026-12-04T05:58:43.112Z"
       },
-      "feed_checked_at": "2026-12-03T05:03:05.307Z",
+      "feed_checked_at": "2026-12-04T05:58:43.091Z",
       "listings": []
     },
-    "macys.com:2026-12-03T05:03:05.325Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-03T05:03:05.325Z",
+    "macys.com:2026-12-04T05:58:43.112Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-04T05:58:43.112Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 11987,
+      "domain_age_days": 11988,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 11987,
-        "checked_at": "2026-12-03T05:03:05.325Z"
+        "domain_age_days": 11988,
+        "checked_at": "2026-12-04T05:58:43.112Z"
       },
-      "feed_checked_at": "2026-12-03T05:03:05.307Z",
+      "feed_checked_at": "2026-12-04T05:58:43.091Z",
       "listings": []
     }
   }
