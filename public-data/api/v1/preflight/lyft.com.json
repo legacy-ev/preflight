@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "lyft.com:2026-12-04T05:58:43.112Z:access:NO_DATA",
+        "evidence_id": "lyft.com:2026-12-05T14:24:06.985Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-04T05:58:43.112Z",
+        "checked_at": "2026-12-05T14:24:06.985Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "lyft.com:2026-12-04T05:58:43.112Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "lyft.com:2026-12-05T14:24:06.985Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-04T05:58:43.112Z",
+        "checked_at": "2026-12-05T14:24:06.985Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "lyft.com:2026-12-04T05:58:43.112Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "lyft.com:2026-12-05T14:24:06.985Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-04T05:58:43.112Z",
+        "checked_at": "2026-12-05T14:24:06.985Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,17 +46,17 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-04T05:58:43.091Z",
+      "feed_checked_at": "2026-12-05T14:24:06.969Z",
       "listed_on": [],
-      "domain_age_days": 9327,
+      "domain_age_days": 9328,
       "lookalike_of": null,
       "injection_findings": []
     },
     "outcomes": {
       "success_rate_7d": 0,
       "success_rate_30d": 0,
-      "sample_size_7d": 7,
-      "sample_size_30d": 30,
+      "sample_size_7d": 6,
+      "sample_size_30d": 29,
       "top_failure_stage": null
     },
     "freshness": {
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/lyft.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-04T05:58:43.112Z",
+    "generated_at": "2026-12-05T14:24:06.985Z",
     "signature": null,
-    "expires_at": "2026-12-05T05:58:43.112Z"
+    "expires_at": "2026-12-06T14:24:06.985Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "ZDJXM2Mhtmv6vh6CotoDfKsebkXCWwbbZz372H6GOEAJ0ThoIVSC9oA0ba2IPZs9zNVbOqhEQG0xPl8FrHoiCA",
-    "generated_at": "2026-12-04T05:58:43.112Z",
-    "expires_at": "2026-12-05T05:58:43.112Z"
+    "sig": "rdRWZCWaA1sbRy4Rocezpq8JoA2RcsfNJuOSyv288TuQgGzsDg7dtupzwq4PXrz-RDMKm5KcEJiVlijbD-NlCA",
+    "generated_at": "2026-12-05T14:24:06.985Z",
+    "expires_at": "2026-12-06T14:24:06.985Z"
   }
 }
