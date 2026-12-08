@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "sainsburys.co.uk:2026-12-07T17:01:54.891Z:access:ACCESS_BLOCKED",
+        "evidence_id": "sainsburys.co.uk:2026-12-08T16:45:01.073Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "sainsburys.co.uk:2026-12-07T17:01:54.891Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "sainsburys.co.uk:2026-12-08T16:45:01.073Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "sainsburys.co.uk:2026-12-07T17:01:54.891Z:access:NO_DATA",
+        "evidence_id": "sainsburys.co.uk:2026-12-08T16:45:01.073Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "sainsburys.co.uk:2026-12-07T17:01:54.891Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "sainsburys.co.uk:2026-12-08T16:45:01.073Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "sainsburys.co.uk:2026-12-07T17:01:54.891Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "sainsburys.co.uk:2026-12-08T16:45:01.073Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,16 +64,16 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-07T17:01:54.877Z",
+      "feed_checked_at": "2026-12-08T16:45:01.054Z",
       "listed_on": [],
-      "domain_age_days": 11324,
+      "domain_age_days": 11325,
       "lookalike_of": null,
       "injection_findings": []
     },
     "outcomes": {
       "success_rate_7d": 0,
       "success_rate_30d": 0,
-      "sample_size_7d": 6,
+      "sample_size_7d": 7,
       "sample_size_30d": 29,
       "top_failure_stage": null
     },
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/sainsburys.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-07T17:01:54.891Z",
+    "generated_at": "2026-12-08T16:45:01.073Z",
     "signature": null,
-    "expires_at": "2026-12-08T17:01:54.891Z"
+    "expires_at": "2026-12-09T16:45:01.073Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "t0jZodvPVDji-mf-50IBC8B1ssbo1pO1cSX2McOEQurxN1S_T4cx6N7Qa85rVFi-JVLh2b4cUW0smuBsPB3pAA",
-    "generated_at": "2026-12-07T17:01:54.891Z",
-    "expires_at": "2026-12-08T17:01:54.891Z"
+    "sig": "TPBCas8nXuUv9Ckzwrt-mn_sc7nYdT_M14iXcv6qJg2wlxIS_kuFitFZm98LmnuYRyN1XvG-xZQ7oxDWDMweDw",
+    "generated_at": "2026-12-08T16:45:01.073Z",
+    "expires_at": "2026-12-09T16:45:01.073Z"
   }
 }

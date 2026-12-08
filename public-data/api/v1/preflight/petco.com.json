@@ -10,36 +10,36 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "petco.com:2026-12-07T17:01:54.891Z:access:ACCESS_BLOCKED",
+        "evidence_id": "petco.com:2026-12-08T16:45:01.073Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "petco.com:2026-12-07T17:01:54.891Z:access:NO_DATA",
+        "evidence_id": "petco.com:2026-12-08T16:45:01.073Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "petco.com:2026-12-07T17:01:54.891Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "petco.com:2026-12-08T16:45:01.073Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "petco.com:2026-12-07T17:01:54.891Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "petco.com:2026-12-08T16:45:01.073Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-07T17:01:54.891Z",
+        "checked_at": "2026-12-08T16:45:01.073Z",
         "ttl_seconds": 3600
       }
     ],
@@ -55,16 +55,16 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-07T17:01:54.877Z",
+      "feed_checked_at": "2026-12-08T16:45:01.054Z",
       "listed_on": [],
-      "domain_age_days": 10799,
+      "domain_age_days": 10800,
       "lookalike_of": null,
       "injection_findings": []
     },
     "outcomes": {
       "success_rate_7d": 0,
       "success_rate_30d": 0,
-      "sample_size_7d": 6,
+      "sample_size_7d": 7,
       "sample_size_30d": 29,
       "top_failure_stage": null
     },
@@ -79,15 +79,15 @@
       "retry": "/preflight/api/v1/preflight/petco.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-07T17:01:54.891Z",
+    "generated_at": "2026-12-08T16:45:01.073Z",
     "signature": null,
-    "expires_at": "2026-12-08T17:01:54.891Z"
+    "expires_at": "2026-12-09T16:45:01.073Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "2vhiAI8XNxee-mtVeJAipLAUR8GkUhPSF0CwCAMBWVwyaKxkf1nAPQd2HohlNdT3f0xwO6Xrm9zJQUYaFbdTAA",
-    "generated_at": "2026-12-07T17:01:54.891Z",
-    "expires_at": "2026-12-08T17:01:54.891Z"
+    "sig": "FCapQ6o5QUIbsEZ4hQoKCdUqVNumD3qiPrBApvm7CbIEqoqzt1A14mHa2bCO5SqLnsgNdaBhq5Ea_sFGqwPgBw",
+    "generated_at": "2026-12-08T16:45:01.073Z",
+    "expires_at": "2026-12-09T16:45:01.073Z"
   }
 }
