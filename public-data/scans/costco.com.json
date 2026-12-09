@@ -1,30 +1,30 @@
 {
   "domain": "costco.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-08T16:45:01.073Z",
+  "checked_at": "2026-12-09T18:58:57.459Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-08T16:45:01.073Z",
+    "checked_at": "2026-12-09T18:58:57.459Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 10858,
+    "domain_age_days": 10859,
     "lookalike_of": null,
     "rdap": {
       "status": "ok",
       "http_status": 200,
-      "domain_age_days": 10858,
-      "checked_at": "2026-12-08T16:45:01.073Z"
+      "domain_age_days": 10859,
+      "checked_at": "2026-12-09T18:58:57.459Z"
     },
-    "feed_checked_at": "2026-12-08T16:45:01.054Z",
+    "feed_checked_at": "2026-12-09T18:58:57.437Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2026-12-08T16:45:01.073Z",
+    "checked_at": "2026-12-09T18:58:57.459Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 301,
@@ -41,7 +41,7 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 53,
+      "latency_ms": 73,
       "headers": {
         "server": {
           "value": "Varnish",
@@ -56,7 +56,7 @@
     "request_count": 1
   },
   "route": {
-    "checked_at": "2026-12-08T16:45:01.073Z",
+    "checked_at": "2026-12-09T18:58:57.459Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -64,13 +64,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-08T16:45:01.073Z",
+    "checked_at": "2026-12-09T18:58:57.459Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-08T16:45:01.073Z",
+    "checked_at": "2026-12-09T18:58:57.459Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -88,7 +88,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "aborted_safety",
-      "attempted_at": "2026-12-08T16:45:01.073Z",
+      "attempted_at": "2026-12-09T18:58:57.459Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -98,10 +98,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-08T16:45:18.355Z",
+  "finished_at": "2026-12-09T18:59:14.950Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-08T16:45:01.073Z",
+      "checked_at": "2026-12-09T18:58:57.459Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -116,8 +116,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "costco.com:2026-12-08T16:45:01.073Z:access:NO_DATA": {
-      "checked_at": "2026-12-08T16:45:01.073Z",
+    "costco.com:2026-12-09T18:58:57.459Z:access:NO_DATA": {
+      "checked_at": "2026-12-09T18:58:57.459Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 301,
@@ -134,7 +134,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 53,
+        "latency_ms": 73,
         "headers": {
           "server": {
             "value": "Varnish",
@@ -148,42 +148,42 @@
       },
       "request_count": 1
     },
-    "costco.com:2026-12-08T16:45:01.073Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2026-12-08T16:45:01.073Z",
+    "costco.com:2026-12-09T18:58:57.459Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-09T18:58:57.459Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 10858,
+      "domain_age_days": 10859,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 10858,
-        "checked_at": "2026-12-08T16:45:01.073Z"
+        "domain_age_days": 10859,
+        "checked_at": "2026-12-09T18:58:57.459Z"
       },
-      "feed_checked_at": "2026-12-08T16:45:01.054Z",
+      "feed_checked_at": "2026-12-09T18:58:57.437Z",
       "listings": []
     },
-    "costco.com:2026-12-08T16:45:01.073Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-08T16:45:01.073Z",
+    "costco.com:2026-12-09T18:58:57.459Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-09T18:58:57.459Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 10858,
+      "domain_age_days": 10859,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 10858,
-        "checked_at": "2026-12-08T16:45:01.073Z"
+        "domain_age_days": 10859,
+        "checked_at": "2026-12-09T18:58:57.459Z"
       },
-      "feed_checked_at": "2026-12-08T16:45:01.054Z",
+      "feed_checked_at": "2026-12-09T18:58:57.437Z",
       "listings": []
     }
   }

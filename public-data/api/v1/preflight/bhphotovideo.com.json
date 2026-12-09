@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "bhphotovideo.com:2026-12-08T16:45:01.073Z:access:NO_DATA",
+        "evidence_id": "bhphotovideo.com:2026-12-09T18:58:57.459Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-08T16:45:01.073Z",
+        "checked_at": "2026-12-09T18:58:57.459Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "bhphotovideo.com:2026-12-08T16:45:01.073Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "bhphotovideo.com:2026-12-09T18:58:57.459Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-08T16:45:01.073Z",
+        "checked_at": "2026-12-09T18:58:57.459Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "bhphotovideo.com:2026-12-08T16:45:01.073Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "bhphotovideo.com:2026-12-09T18:58:57.459Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-08T16:45:01.073Z",
+        "checked_at": "2026-12-09T18:58:57.459Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-08T16:45:01.054Z",
+      "feed_checked_at": "2026-12-09T18:58:57.437Z",
       "listed_on": [],
-      "domain_age_days": 11165,
+      "domain_age_days": 11166,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/bhphotovideo.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-08T16:45:01.073Z",
+    "generated_at": "2026-12-09T18:58:57.459Z",
     "signature": null,
-    "expires_at": "2026-12-09T16:45:01.073Z"
+    "expires_at": "2026-12-10T18:58:57.459Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "hix1yZU2kd3wNRJUv0Ye4DmBZNfc9x0CInh_K8RZQRd-lboIVL1xLtPACcIP_I1MUP32WCTfkEhhAuSNgDw0DA",
-    "generated_at": "2026-12-08T16:45:01.073Z",
-    "expires_at": "2026-12-09T16:45:01.073Z"
+    "sig": "Af_HEsKv13U1A6jKFEM7R5Ci_6GuanFPENqgqu569D-SP_8vVltfAMSeszADV25d79m6hc-8AhvlmOvA9XH0DQ",
+    "generated_at": "2026-12-09T18:58:57.459Z",
+    "expires_at": "2026-12-10T18:58:57.459Z"
   }
 }
