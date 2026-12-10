@@ -1,32 +1,31 @@
 {
   "domain": "deliveroo.co.uk",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-09T18:58:57.459Z",
+  "checked_at": "2026-12-10T20:54:45.616Z",
   "scanned": true,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-09T18:58:57.459Z",
+    "checked_at": "2026-12-10T20:54:45.616Z",
     "ttl_seconds": 3600,
-    "complete": true,
+    "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 5285,
+    "domain_age_days": null,
     "lookalike_of": null,
     "rdap": {
-      "status": "ok",
-      "http_status": 200,
-      "domain_age_days": 5285,
-      "checked_at": "2026-12-09T18:58:57.459Z"
+      "status": "timeout",
+      "http_status": null,
+      "domain_age_days": null
     },
-    "feed_checked_at": "2026-12-09T18:58:57.437Z",
+    "feed_checked_at": "2026-12-10T20:54:45.588Z",
     "listings": [],
-    "homepage_sha256": "defad10bcb8105e77968e88bb904e980460820cc652ab31682182f5561d297ac",
+    "homepage_sha256": "05be5baaf8cf7dc47e321f1431ffe48041d8e9f5a44c6d7ae11778998c92999c",
     "homepage_truncated": false
   },
   "access": {
-    "checked_at": "2026-12-09T18:58:57.459Z",
+    "checked_at": "2026-12-10T20:54:45.616Z",
     "ttl_seconds": 86400,
     "complete": true,
     "status": 200,
@@ -108,7 +107,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 1618,
+        "latency_ms": 1170,
         "headers": {
           "content-type": {
             "value": "text/html; charset=utf-8",
@@ -119,7 +118,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a67641795cdbaccf-MSP",
+            "value": "a67f2aa31e031986-SJC",
             "untrusted_evidence": true
           }
         }
@@ -132,7 +131,7 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 154,
+      "latency_ms": 700,
       "headers": {
         "content-type": {
           "value": "text/plain; charset=utf-8",
@@ -143,7 +142,7 @@
           "untrusted_evidence": true
         },
         "cf-ray": {
-          "value": "a676417259e8accf-MSP",
+          "value": "a67f2a98aad81986-SJC",
           "untrusted_evidence": true
         }
       }
@@ -162,7 +161,7 @@
     "request_count": 7
   },
   "route": {
-    "checked_at": "2026-12-09T18:58:57.459Z",
+    "checked_at": "2026-12-10T20:54:45.616Z",
     "ttl_seconds": 86400,
     "complete": true,
     "routes": [
@@ -183,7 +182,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 195,
+        "latency_ms": 226,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -194,7 +193,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a6764189beb7accf-MSP",
+            "value": "a67f2ab0ac141986-SJC",
             "untrusted_evidence": true
           }
         }
@@ -206,7 +205,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 224,
+        "latency_ms": 236,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -217,7 +216,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a67641913ae9accf-MSP",
+            "value": "a67f2ab85c141986-SJC",
             "untrusted_evidence": true
           }
         }
@@ -229,7 +228,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 174,
+        "latency_ms": 242,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -240,7 +239,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a6764198de7daccf-MSP",
+            "value": "a67f2ac01c0e1986-SJC",
             "untrusted_evidence": true
           }
         }
@@ -252,7 +251,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 197,
+        "latency_ms": 227,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -263,7 +262,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a67641a03ac8accf-MSP",
+            "value": "a67f2ac7dc8e1986-SJC",
             "untrusted_evidence": true
           }
         }
@@ -275,7 +274,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 180,
+        "latency_ms": 260,
         "headers": {
           "content-type": {
             "value": "text/html; charset=utf-8",
@@ -286,7 +285,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a67641a7af0aaccf-MSP",
+            "value": "a67f2acf8d901986-SJC",
             "untrusted_evidence": true
           }
         }
@@ -295,13 +294,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-09T18:58:57.459Z",
+    "checked_at": "2026-12-10T20:54:45.616Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-09T18:58:57.459Z",
+    "checked_at": "2026-12-10T20:54:45.616Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -319,7 +318,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "success",
-      "attempted_at": "2026-12-09T18:58:57.459Z",
+      "attempted_at": "2026-12-10T20:54:45.616Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -329,10 +328,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-09T19:01:11.618Z",
+  "finished_at": "2026-12-10T20:58:45.515Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-09T18:58:57.459Z",
+      "checked_at": "2026-12-10T20:54:45.616Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -347,25 +346,44 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "deliveroo.co.uk:2026-12-09T18:58:57.459Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-09T18:58:57.459Z",
+    "deliveroo.co.uk:2026-12-10T20:54:45.616Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-10T20:54:45.616Z",
       "ttl_seconds": 3600,
-      "complete": true,
+      "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 5285,
+      "domain_age_days": null,
       "lookalike_of": null,
       "rdap": {
-        "status": "ok",
-        "http_status": 200,
-        "domain_age_days": 5285,
-        "checked_at": "2026-12-09T18:58:57.459Z"
+        "status": "timeout",
+        "http_status": null,
+        "domain_age_days": null
       },
-      "feed_checked_at": "2026-12-09T18:58:57.437Z",
+      "feed_checked_at": "2026-12-10T20:54:45.588Z",
       "listings": [],
-      "homepage_sha256": "defad10bcb8105e77968e88bb904e980460820cc652ab31682182f5561d297ac",
+      "homepage_sha256": "05be5baaf8cf7dc47e321f1431ffe48041d8e9f5a44c6d7ae11778998c92999c",
+      "homepage_truncated": false
+    },
+    "deliveroo.co.uk:2026-12-10T20:54:45.616Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-10T20:54:45.616Z",
+      "ttl_seconds": 3600,
+      "complete": false,
+      "independently_verified": false,
+      "feed_status": "ok",
+      "listed_on": [],
+      "findings": [],
+      "domain_age_days": null,
+      "lookalike_of": null,
+      "rdap": {
+        "status": "timeout",
+        "http_status": null,
+        "domain_age_days": null
+      },
+      "feed_checked_at": "2026-12-10T20:54:45.588Z",
+      "listings": [],
+      "homepage_sha256": "05be5baaf8cf7dc47e321f1431ffe48041d8e9f5a44c6d7ae11778998c92999c",
       "homepage_truncated": false
     }
   }

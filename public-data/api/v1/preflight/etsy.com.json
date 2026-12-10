@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "etsy.com:2026-12-09T18:58:57.459Z:access:NO_DATA",
+        "evidence_id": "etsy.com:2026-12-10T20:54:45.616Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-09T18:58:57.459Z",
+        "checked_at": "2026-12-10T20:54:45.616Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "etsy.com:2026-12-09T18:58:57.459Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "etsy.com:2026-12-10T20:54:45.616Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-09T18:58:57.459Z",
+        "checked_at": "2026-12-10T20:54:45.616Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "etsy.com:2026-12-09T18:58:57.459Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "etsy.com:2026-12-10T20:54:45.616Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-09T18:58:57.459Z",
+        "checked_at": "2026-12-10T20:54:45.616Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-09T18:58:57.437Z",
+      "feed_checked_at": "2026-12-10T20:54:45.588Z",
       "listed_on": [],
-      "domain_age_days": 8342,
+      "domain_age_days": 8343,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/etsy.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-09T18:58:57.459Z",
+    "generated_at": "2026-12-10T20:54:45.616Z",
     "signature": null,
-    "expires_at": "2026-12-10T18:58:57.459Z"
+    "expires_at": "2026-12-11T20:54:45.616Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "8cxmaw98rf5wYsUls6CMBvWDPoBhxSCMF-mI6Jj1pqGcUWYD5k9D2tUgJD8D5UAd4jzbBg6JlzBhc_qgxNRDBw",
-    "generated_at": "2026-12-09T18:58:57.459Z",
-    "expires_at": "2026-12-10T18:58:57.459Z"
+    "sig": "HaBWt1Yhb8HrFAX7t50dHidojRmzdfAObbzJw9KyJc4ZkRtgkkp6q0F2ncvWsuJxYx-E9qSxxYG1FUS5oJGgCQ",
+    "generated_at": "2026-12-10T20:54:45.616Z",
+    "expires_at": "2026-12-11T20:54:45.616Z"
   }
 }

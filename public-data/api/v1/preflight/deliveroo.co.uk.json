@@ -3,16 +3,25 @@
     "domain": "deliveroo.co.uk",
     "intent": "read",
     "verdict": "CAUTION",
-    "confidence": "medium",
-    "summary": "CAUTION: Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
+    "confidence": "low",
+    "summary": "CAUTION: Required scan coverage is incomplete or unavailable. Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
     "reasons": [
+      {
+        "code": "DATA_INCOMPLETE",
+        "severity": "caution",
+        "text": "Required scan coverage is incomplete or unavailable.",
+        "evidence_id": "deliveroo.co.uk:2026-12-10T20:54:45.616Z:safety:DATA_INCOMPLETE",
+        "source": "preflight_scan",
+        "checked_at": "2026-12-10T20:54:45.616Z",
+        "ttl_seconds": 3600
+      },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "deliveroo.co.uk:2026-12-09T18:58:57.459Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "deliveroo.co.uk:2026-12-10T20:54:45.616Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-09T18:58:57.459Z",
+        "checked_at": "2026-12-10T20:54:45.616Z",
         "ttl_seconds": 3600
       }
     ],
@@ -37,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-09T18:58:57.437Z",
+      "feed_checked_at": "2026-12-10T20:54:45.588Z",
       "listed_on": [],
-      "domain_age_days": 5285,
+      "domain_age_days": null,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -61,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/deliveroo.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-09T18:58:57.459Z",
+    "generated_at": "2026-12-10T20:54:45.616Z",
     "signature": null,
-    "expires_at": "2026-12-10T18:58:57.459Z"
+    "expires_at": "2026-12-11T20:54:45.616Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "etVRI-vSYJLOHwsHSjNSIPc-aHgoAeAxcucTAn4majhHL1y3nziK1XAFUIXQ-Tqv9VXLNhq17Ff-7T0uhKa2CA",
-    "generated_at": "2026-12-09T18:58:57.459Z",
-    "expires_at": "2026-12-10T18:58:57.459Z"
+    "sig": "JMZumEVmyHy8XkY8S8r5J09wCmVTWrQurkT56sDFYR72K9FeqvReJYm_gmTEurJV6xGUldzf3FKkJgzyv004AQ",
+    "generated_at": "2026-12-10T20:54:45.616Z",
+    "expires_at": "2026-12-11T20:54:45.616Z"
   }
 }
