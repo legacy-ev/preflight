@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "stubhub.com:2026-12-10T20:54:45.616Z:access:NO_DATA",
+        "evidence_id": "stubhub.com:2026-12-11T21:59:20.763Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-10T20:54:45.616Z",
+        "checked_at": "2026-12-11T21:59:20.763Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "stubhub.com:2026-12-10T20:54:45.616Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "stubhub.com:2026-12-11T21:59:20.763Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-10T20:54:45.616Z",
+        "checked_at": "2026-12-11T21:59:20.763Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "stubhub.com:2026-12-10T20:54:45.616Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "stubhub.com:2026-12-11T21:59:20.763Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-10T20:54:45.616Z",
+        "checked_at": "2026-12-11T21:59:20.763Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-10T20:54:45.588Z",
+      "feed_checked_at": "2026-12-11T21:59:20.739Z",
       "listed_on": [],
-      "domain_age_days": 9666,
+      "domain_age_days": 9667,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/stubhub.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-10T20:54:45.616Z",
+    "generated_at": "2026-12-11T21:59:20.763Z",
     "signature": null,
-    "expires_at": "2026-12-11T20:54:45.616Z"
+    "expires_at": "2026-12-12T21:59:20.763Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "KjAambli981_9b5aJcf0bM2K73rBO6f7AV4eT-isgbJ02hoJZaHpxAblL7JtcCuA3ewNoD0nn16_w70rKLb3Cw",
-    "generated_at": "2026-12-10T20:54:45.616Z",
-    "expires_at": "2026-12-11T20:54:45.616Z"
+    "sig": "2_psvdGGDbKU8NrXSqtrgWV76yBoZvcCxCq_pd-ZexJhr2F9PB37Pb198r7X5RB39KZ6shGkdm0ZuG6GpE6qDQ",
+    "generated_at": "2026-12-11T21:59:20.763Z",
+    "expires_at": "2026-12-12T21:59:20.763Z"
   }
 }

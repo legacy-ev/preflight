@@ -1,30 +1,30 @@
 {
   "domain": "sephora.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-10T20:54:45.616Z",
+  "checked_at": "2026-12-11T21:59:20.763Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-10T20:54:45.616Z",
+    "checked_at": "2026-12-11T21:59:20.763Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 11034,
+    "domain_age_days": 11035,
     "lookalike_of": null,
     "rdap": {
       "status": "ok",
       "http_status": 200,
-      "domain_age_days": 11034,
-      "checked_at": "2026-12-10T20:54:45.616Z"
+      "domain_age_days": 11035,
+      "checked_at": "2026-12-11T21:59:20.763Z"
     },
-    "feed_checked_at": "2026-12-10T20:54:45.588Z",
+    "feed_checked_at": "2026-12-11T21:59:20.739Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2026-12-10T20:54:45.616Z",
+    "checked_at": "2026-12-11T21:59:20.763Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 301,
@@ -41,14 +41,14 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 328,
+      "latency_ms": 110,
       "headers": {
         "server": {
           "value": "AkamaiGHost",
           "untrusted_evidence": true
         },
         "akamai-grn": {
-          "value": "0.9ced2017.1796936159.9b9468a",
+          "value": "0.982d3e17.1797026409.6e5f6cd",
           "untrusted_evidence": true
         }
       }
@@ -56,7 +56,7 @@
     "request_count": 1
   },
   "route": {
-    "checked_at": "2026-12-10T20:54:45.616Z",
+    "checked_at": "2026-12-11T21:59:20.763Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -64,13 +64,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-10T20:54:45.616Z",
+    "checked_at": "2026-12-11T21:59:20.763Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-10T20:54:45.616Z",
+    "checked_at": "2026-12-11T21:59:20.763Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -88,7 +88,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "aborted_safety",
-      "attempted_at": "2026-12-10T20:54:45.616Z",
+      "attempted_at": "2026-12-11T21:59:20.763Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -98,10 +98,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-10T20:56:16.736Z",
+  "finished_at": "2026-12-11T22:00:26.718Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-10T20:54:45.616Z",
+      "checked_at": "2026-12-11T21:59:20.763Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -116,8 +116,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "sephora.com:2026-12-10T20:54:45.616Z:access:NO_DATA": {
-      "checked_at": "2026-12-10T20:54:45.616Z",
+    "sephora.com:2026-12-11T21:59:20.763Z:access:NO_DATA": {
+      "checked_at": "2026-12-11T21:59:20.763Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 301,
@@ -134,56 +134,56 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 328,
+        "latency_ms": 110,
         "headers": {
           "server": {
             "value": "AkamaiGHost",
             "untrusted_evidence": true
           },
           "akamai-grn": {
-            "value": "0.9ced2017.1796936159.9b9468a",
+            "value": "0.982d3e17.1797026409.6e5f6cd",
             "untrusted_evidence": true
           }
         }
       },
       "request_count": 1
     },
-    "sephora.com:2026-12-10T20:54:45.616Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2026-12-10T20:54:45.616Z",
+    "sephora.com:2026-12-11T21:59:20.763Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-11T21:59:20.763Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 11034,
+      "domain_age_days": 11035,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 11034,
-        "checked_at": "2026-12-10T20:54:45.616Z"
+        "domain_age_days": 11035,
+        "checked_at": "2026-12-11T21:59:20.763Z"
       },
-      "feed_checked_at": "2026-12-10T20:54:45.588Z",
+      "feed_checked_at": "2026-12-11T21:59:20.739Z",
       "listings": []
     },
-    "sephora.com:2026-12-10T20:54:45.616Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-10T20:54:45.616Z",
+    "sephora.com:2026-12-11T21:59:20.763Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-11T21:59:20.763Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 11034,
+      "domain_age_days": 11035,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 11034,
-        "checked_at": "2026-12-10T20:54:45.616Z"
+        "domain_age_days": 11035,
+        "checked_at": "2026-12-11T21:59:20.763Z"
       },
-      "feed_checked_at": "2026-12-10T20:54:45.588Z",
+      "feed_checked_at": "2026-12-11T21:59:20.739Z",
       "listings": []
     }
   }
