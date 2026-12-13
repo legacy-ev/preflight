@@ -1,32 +1,32 @@
 {
   "domain": "deliveroo.co.uk",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-12T20:45:38.817Z",
+  "checked_at": "2026-12-13T19:57:39.405Z",
   "scanned": true,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-12T20:45:38.817Z",
+    "checked_at": "2026-12-13T19:57:39.405Z",
     "ttl_seconds": 3600,
     "complete": true,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 5288,
+    "domain_age_days": 5289,
     "lookalike_of": null,
     "rdap": {
       "status": "ok",
       "http_status": 200,
-      "domain_age_days": 5288,
-      "checked_at": "2026-12-12T20:45:38.817Z"
+      "domain_age_days": 5289,
+      "checked_at": "2026-12-13T19:57:39.405Z"
     },
-    "feed_checked_at": "2026-12-12T20:45:38.794Z",
+    "feed_checked_at": "2026-12-13T19:57:39.385Z",
     "listings": [],
-    "homepage_sha256": "b7c3bd9d1cb3f3edd55984f644911224eba08baf897139613b8a39acf504641e",
+    "homepage_sha256": "bea0ccd075b3f79317720cdd6c50d08f64b1bda50d7d2097a6c99ed264f7f137",
     "homepage_truncated": false
   },
   "access": {
-    "checked_at": "2026-12-12T20:45:38.817Z",
+    "checked_at": "2026-12-13T19:57:39.405Z",
     "ttl_seconds": 86400,
     "complete": true,
     "status": 200,
@@ -108,7 +108,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 270,
+        "latency_ms": 578,
         "headers": {
           "content-type": {
             "value": "text/html; charset=utf-8",
@@ -119,7 +119,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a68f9716b96ba1d9-MSP",
+            "value": "a6978cf95a4def83-PDX",
             "untrusted_evidence": true
           }
         }
@@ -132,7 +132,7 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 121,
+      "latency_ms": 90,
       "headers": {
         "content-type": {
           "value": "text/plain; charset=utf-8",
@@ -143,7 +143,7 @@
           "untrusted_evidence": true
         },
         "cf-ray": {
-          "value": "a68f970fd83da1d9-MSP",
+          "value": "a6978cf2ac8eef83-PDX",
           "untrusted_evidence": true
         }
       }
@@ -162,7 +162,7 @@
     "request_count": 7
   },
   "route": {
-    "checked_at": "2026-12-12T20:45:38.817Z",
+    "checked_at": "2026-12-13T19:57:39.405Z",
     "ttl_seconds": 86400,
     "complete": true,
     "routes": [
@@ -183,7 +183,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 166,
+        "latency_ms": 269,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -194,7 +194,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a68f971eabf4a1d9-MSP",
+            "value": "a6978d03399aef83-PDX",
             "untrusted_evidence": true
           }
         }
@@ -206,7 +206,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 161,
+        "latency_ms": 227,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -217,7 +217,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a68f9725ee83a1d9-MSP",
+            "value": "a6978d0b2efcef83-PDX",
             "untrusted_evidence": true
           }
         }
@@ -229,7 +229,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 167,
+        "latency_ms": 220,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -240,7 +240,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a68f972d3ea1a1d9-MSP",
+            "value": "a6978d12dc8def83-PDX",
             "untrusted_evidence": true
           }
         }
@@ -252,7 +252,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 168,
+        "latency_ms": 225,
         "headers": {
           "content-type": {
             "value": "application/json; charset=utf-8",
@@ -263,7 +263,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a68f97347fa4a1d9-MSP",
+            "value": "a6978d1a7993ef83-PDX",
             "untrusted_evidence": true
           }
         }
@@ -275,7 +275,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 161,
+        "latency_ms": 226,
         "headers": {
           "content-type": {
             "value": "text/html; charset=utf-8",
@@ -286,7 +286,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a68f973bc886a1d9-MSP",
+            "value": "a6978d221f94ef83-PDX",
             "untrusted_evidence": true
           }
         }
@@ -295,13 +295,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-12T20:45:38.817Z",
+    "checked_at": "2026-12-13T19:57:39.405Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-12T20:45:38.817Z",
+    "checked_at": "2026-12-13T19:57:39.405Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -319,7 +319,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "success",
-      "attempted_at": "2026-12-12T20:45:38.817Z",
+      "attempted_at": "2026-12-13T19:57:39.405Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -329,10 +329,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-12T20:48:39.895Z",
+  "finished_at": "2026-12-13T19:59:54.514Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-12T20:45:38.817Z",
+      "checked_at": "2026-12-13T19:57:39.405Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -347,25 +347,25 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "deliveroo.co.uk:2026-12-12T20:45:38.817Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-12T20:45:38.817Z",
+    "deliveroo.co.uk:2026-12-13T19:57:39.405Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-13T19:57:39.405Z",
       "ttl_seconds": 3600,
       "complete": true,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 5288,
+      "domain_age_days": 5289,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 5288,
-        "checked_at": "2026-12-12T20:45:38.817Z"
+        "domain_age_days": 5289,
+        "checked_at": "2026-12-13T19:57:39.405Z"
       },
-      "feed_checked_at": "2026-12-12T20:45:38.794Z",
+      "feed_checked_at": "2026-12-13T19:57:39.385Z",
       "listings": [],
-      "homepage_sha256": "b7c3bd9d1cb3f3edd55984f644911224eba08baf897139613b8a39acf504641e",
+      "homepage_sha256": "bea0ccd075b3f79317720cdd6c50d08f64b1bda50d7d2097a6c99ed264f7f137",
       "homepage_truncated": false
     }
   }

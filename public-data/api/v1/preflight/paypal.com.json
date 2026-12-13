@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "paypal.com:2026-12-12T20:45:38.817Z:access:NO_DATA",
+        "evidence_id": "paypal.com:2026-12-13T19:57:39.405Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-12T20:45:38.817Z",
+        "checked_at": "2026-12-13T19:57:39.405Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "paypal.com:2026-12-12T20:45:38.817Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "paypal.com:2026-12-13T19:57:39.405Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-12T20:45:38.817Z",
+        "checked_at": "2026-12-13T19:57:39.405Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "paypal.com:2026-12-12T20:45:38.817Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "paypal.com:2026-12-13T19:57:39.405Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-12T20:45:38.817Z",
+        "checked_at": "2026-12-13T19:57:39.405Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-12T20:45:38.794Z",
+      "feed_checked_at": "2026-12-13T19:57:39.385Z",
       "listed_on": [],
-      "domain_age_days": 10012,
+      "domain_age_days": 10013,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/paypal.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-12T20:45:38.817Z",
+    "generated_at": "2026-12-13T19:57:39.405Z",
     "signature": null,
-    "expires_at": "2026-12-13T20:45:38.817Z"
+    "expires_at": "2026-12-14T19:57:39.405Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "f5WBWnh1NT_qt5Ollmdh8LNJUfD4ntcglVcTl-r6ORPWMAECwOqFZjLAH0j-u2UATYTj3YMIvnxYoYb3c9JQBw",
-    "generated_at": "2026-12-12T20:45:38.817Z",
-    "expires_at": "2026-12-13T20:45:38.817Z"
+    "sig": "u2NSt0-c_slR-nR-qDPfb3lrIpaw80bLOCalLRtwemWc3oIaXP4qQ_Zq10oheYjJW1ua8zHFFzxo6jr9UQYIAg",
+    "generated_at": "2026-12-13T19:57:39.405Z",
+    "expires_at": "2026-12-14T19:57:39.405Z"
   }
 }
