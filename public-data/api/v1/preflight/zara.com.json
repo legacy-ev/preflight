@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "zara.com:2026-12-13T19:57:39.405Z:access:ACCESS_BLOCKED",
+        "evidence_id": "zara.com:2026-12-14T22:42:53.678Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-13T19:57:39.405Z",
+        "checked_at": "2026-12-14T22:42:53.678Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "zara.com:2026-12-13T19:57:39.405Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "zara.com:2026-12-14T22:42:53.678Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-13T19:57:39.405Z",
+        "checked_at": "2026-12-14T22:42:53.678Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "zara.com:2026-12-13T19:57:39.405Z:access:NO_DATA",
+        "evidence_id": "zara.com:2026-12-14T22:42:53.678Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-13T19:57:39.405Z",
+        "checked_at": "2026-12-14T22:42:53.678Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "zara.com:2026-12-13T19:57:39.405Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "zara.com:2026-12-14T22:42:53.678Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-13T19:57:39.405Z",
+        "checked_at": "2026-12-14T22:42:53.678Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "zara.com:2026-12-13T19:57:39.405Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "zara.com:2026-12-14T22:42:53.678Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-13T19:57:39.405Z",
+        "checked_at": "2026-12-14T22:42:53.678Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,9 +64,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-13T19:57:39.385Z",
+      "feed_checked_at": "2026-12-14T22:42:53.660Z",
       "listed_on": [],
-      "domain_age_days": 10790,
+      "domain_age_days": null,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/zara.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-13T19:57:39.405Z",
+    "generated_at": "2026-12-14T22:42:53.678Z",
     "signature": null,
-    "expires_at": "2026-12-14T19:57:39.405Z"
+    "expires_at": "2026-12-15T22:42:53.678Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "c2O4RfNB2qH3a1KqUVHomU2lCCePtsdXNG_sdctPq6y2eEIsnRpqBOGuAPs84eRDmizLmqyYriJI-EjQczB9BQ",
-    "generated_at": "2026-12-13T19:57:39.405Z",
-    "expires_at": "2026-12-14T19:57:39.405Z"
+    "sig": "ASZdzZEeGEUKZ5VP69D3uXJll-_rArdP1IUfjoX-A0xnSnklf2XpLhJS4-7N9w0qIFUpA_Wn8xxTIq7w2duYDg",
+    "generated_at": "2026-12-14T22:42:53.678Z",
+    "expires_at": "2026-12-15T22:42:53.678Z"
   }
 }
