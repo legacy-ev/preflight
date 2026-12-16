@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "etsy.com:2026-12-16T01:13:48.804Z:access:NO_DATA",
+        "evidence_id": "etsy.com:2026-12-16T15:59:30.855Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-16T01:13:48.804Z",
+        "checked_at": "2026-12-16T15:59:30.855Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "etsy.com:2026-12-16T01:13:48.804Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "etsy.com:2026-12-16T15:59:30.855Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-16T01:13:48.804Z",
+        "checked_at": "2026-12-16T15:59:30.855Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "etsy.com:2026-12-16T01:13:48.804Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "etsy.com:2026-12-16T15:59:30.855Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-16T01:13:48.804Z",
+        "checked_at": "2026-12-16T15:59:30.855Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,7 +46,7 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-16T01:13:48.785Z",
+      "feed_checked_at": "2026-12-16T15:59:30.832Z",
       "listed_on": [],
       "domain_age_days": 8349,
       "lookalike_of": null,
@@ -56,7 +56,7 @@
       "success_rate_7d": 0,
       "success_rate_30d": 0,
       "sample_size_7d": 7,
-      "sample_size_30d": 29,
+      "sample_size_30d": 28,
       "top_failure_stage": null
     },
     "freshness": {
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/etsy.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-16T01:13:48.804Z",
+    "generated_at": "2026-12-16T15:59:30.855Z",
     "signature": null,
-    "expires_at": "2026-12-17T01:13:48.804Z"
+    "expires_at": "2026-12-17T15:59:30.855Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "4Cpyg0ARdbKI2rhBTkxTmpQEclre7W7FLM7jBoWURHgu08NtBTISm4mrrxbsj2p2L0wc8f6Ch06TgS_RVXQKAA",
-    "generated_at": "2026-12-16T01:13:48.804Z",
-    "expires_at": "2026-12-17T01:13:48.804Z"
+    "sig": "2817NBDNFUN_0EqKAabMqUPcXgISJSzN1ipDuMzsDcn3BW1yUsGSveKHk11tfJ7IH34Ys6bbFJyIUd8eSWTCAQ",
+    "generated_at": "2026-12-16T15:59:30.855Z",
+    "expires_at": "2026-12-17T15:59:30.855Z"
   }
 }
