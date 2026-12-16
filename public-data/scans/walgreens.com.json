@@ -1,30 +1,29 @@
 {
   "domain": "walgreens.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-14T22:42:53.678Z",
+  "checked_at": "2026-12-16T01:13:48.804Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 11547,
+    "domain_age_days": null,
     "lookalike_of": null,
     "rdap": {
-      "status": "ok",
-      "http_status": 200,
-      "domain_age_days": 11547,
-      "checked_at": "2026-12-14T22:42:53.678Z"
+      "status": "unavailable",
+      "http_status": 429,
+      "domain_age_days": null
     },
-    "feed_checked_at": "2026-12-14T22:42:53.660Z",
+    "feed_checked_at": "2026-12-16T01:13:48.785Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 301,
@@ -41,10 +40,10 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 131,
+      "latency_ms": 505,
       "headers": {
         "akamai-grn": {
-          "value": "0.e5d11102.1797288264.921f6b3c",
+          "value": "0.6e6d3e17.1797383703.dc3848d3",
           "untrusted_evidence": true
         }
       }
@@ -52,7 +51,7 @@
     "request_count": 1
   },
   "route": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -60,13 +59,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -84,7 +83,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "aborted_safety",
-      "attempted_at": "2026-12-14T22:42:53.678Z",
+      "attempted_at": "2026-12-16T01:13:48.804Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -94,10 +93,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-14T22:44:30.905Z",
+  "finished_at": "2026-12-16T01:15:06.190Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -112,8 +111,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "walgreens.com:2026-12-14T22:42:53.678Z:access:NO_DATA": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+    "walgreens.com:2026-12-16T01:13:48.804Z:access:NO_DATA": {
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 301,
@@ -130,52 +129,50 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 131,
+        "latency_ms": 505,
         "headers": {
           "akamai-grn": {
-            "value": "0.e5d11102.1797288264.921f6b3c",
+            "value": "0.6e6d3e17.1797383703.dc3848d3",
             "untrusted_evidence": true
           }
         }
       },
       "request_count": 1
     },
-    "walgreens.com:2026-12-14T22:42:53.678Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+    "walgreens.com:2026-12-16T01:13:48.804Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 11547,
+      "domain_age_days": null,
       "lookalike_of": null,
       "rdap": {
-        "status": "ok",
-        "http_status": 200,
-        "domain_age_days": 11547,
-        "checked_at": "2026-12-14T22:42:53.678Z"
+        "status": "unavailable",
+        "http_status": 429,
+        "domain_age_days": null
       },
-      "feed_checked_at": "2026-12-14T22:42:53.660Z",
+      "feed_checked_at": "2026-12-16T01:13:48.785Z",
       "listings": []
     },
-    "walgreens.com:2026-12-14T22:42:53.678Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+    "walgreens.com:2026-12-16T01:13:48.804Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 11547,
+      "domain_age_days": null,
       "lookalike_of": null,
       "rdap": {
-        "status": "ok",
-        "http_status": 200,
-        "domain_age_days": 11547,
-        "checked_at": "2026-12-14T22:42:53.678Z"
+        "status": "unavailable",
+        "http_status": 429,
+        "domain_age_days": null
       },
-      "feed_checked_at": "2026-12-14T22:42:53.660Z",
+      "feed_checked_at": "2026-12-16T01:13:48.785Z",
       "listings": []
     }
   }

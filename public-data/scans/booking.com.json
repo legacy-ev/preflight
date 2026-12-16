@@ -1,30 +1,30 @@
 {
   "domain": "booking.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-14T22:42:53.678Z",
+  "checked_at": "2026-12-16T01:13:48.804Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 10468,
+    "domain_age_days": 10469,
     "lookalike_of": null,
     "rdap": {
       "status": "ok",
       "http_status": 200,
-      "domain_age_days": 10468,
-      "checked_at": "2026-12-14T22:42:53.678Z"
+      "domain_age_days": 10469,
+      "checked_at": "2026-12-16T01:13:48.804Z"
     },
-    "feed_checked_at": "2026-12-14T22:42:53.660Z",
+    "feed_checked_at": "2026-12-16T01:13:48.785Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 301,
@@ -106,7 +106,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 572,
+        "latency_ms": 751,
         "headers": {
           "server": {
             "value": "istio-envoy",
@@ -122,7 +122,7 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 122,
+      "latency_ms": 57,
       "headers": {
         "content-type": {
           "value": "text/plain",
@@ -141,14 +141,14 @@
       "crawl_delay_seconds": 0
     },
     "robots_policy_status": "available",
-    "robots_sha256": "cbd21e82c02de0421869a39b88e037158c6d536f42e1b310376ccdb264ed1993",
+    "robots_sha256": "9658fc5b310d538cb01769601ee2fb2d27ce6763f5a3e206916ed1191dc25142",
     "probe_path": "/",
     "block_page": false,
     "pay_per_crawl": null,
     "request_count": 2
   },
   "route": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -156,13 +156,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-14T22:42:53.678Z",
+    "checked_at": "2026-12-16T01:13:48.804Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -180,7 +180,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "failed",
-      "attempted_at": "2026-12-14T22:42:53.678Z",
+      "attempted_at": "2026-12-16T01:13:48.804Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -190,10 +190,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-14T22:46:00.692Z",
+  "finished_at": "2026-12-16T01:16:09.004Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -208,8 +208,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "booking.com:2026-12-14T22:42:53.678Z:access:NO_DATA": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+    "booking.com:2026-12-16T01:13:48.804Z:access:NO_DATA": {
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 301,
@@ -291,7 +291,7 @@
           "challenge": false,
           "block_page": false,
           "truncated": false,
-          "latency_ms": 572,
+          "latency_ms": 751,
           "headers": {
             "server": {
               "value": "istio-envoy",
@@ -307,7 +307,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 122,
+        "latency_ms": 57,
         "headers": {
           "content-type": {
             "value": "text/plain",
@@ -326,48 +326,48 @@
         "crawl_delay_seconds": 0
       },
       "robots_policy_status": "available",
-      "robots_sha256": "cbd21e82c02de0421869a39b88e037158c6d536f42e1b310376ccdb264ed1993",
+      "robots_sha256": "9658fc5b310d538cb01769601ee2fb2d27ce6763f5a3e206916ed1191dc25142",
       "probe_path": "/",
       "block_page": false,
       "pay_per_crawl": null,
       "request_count": 2
     },
-    "booking.com:2026-12-14T22:42:53.678Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+    "booking.com:2026-12-16T01:13:48.804Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 10468,
+      "domain_age_days": 10469,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 10468,
-        "checked_at": "2026-12-14T22:42:53.678Z"
+        "domain_age_days": 10469,
+        "checked_at": "2026-12-16T01:13:48.804Z"
       },
-      "feed_checked_at": "2026-12-14T22:42:53.660Z",
+      "feed_checked_at": "2026-12-16T01:13:48.785Z",
       "listings": []
     },
-    "booking.com:2026-12-14T22:42:53.678Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-14T22:42:53.678Z",
+    "booking.com:2026-12-16T01:13:48.804Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-16T01:13:48.804Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 10468,
+      "domain_age_days": 10469,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 10468,
-        "checked_at": "2026-12-14T22:42:53.678Z"
+        "domain_age_days": 10469,
+        "checked_at": "2026-12-16T01:13:48.804Z"
       },
-      "feed_checked_at": "2026-12-14T22:42:53.660Z",
+      "feed_checked_at": "2026-12-16T01:13:48.785Z",
       "listings": []
     }
   }
