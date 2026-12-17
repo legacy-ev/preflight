@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "chewy.com:2026-12-16T15:59:30.855Z:access:NO_DATA",
+        "evidence_id": "chewy.com:2026-12-17T11:42:02.473Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-16T15:59:30.855Z",
+        "checked_at": "2026-12-17T11:42:02.473Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "chewy.com:2026-12-16T15:59:30.855Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "chewy.com:2026-12-17T11:42:02.473Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-16T15:59:30.855Z",
+        "checked_at": "2026-12-17T11:42:02.473Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "chewy.com:2026-12-16T15:59:30.855Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "chewy.com:2026-12-17T11:42:02.473Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-16T15:59:30.855Z",
+        "checked_at": "2026-12-17T11:42:02.473Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-16T15:59:30.832Z",
+      "feed_checked_at": "2026-12-17T11:42:02.454Z",
       "listed_on": [],
-      "domain_age_days": 8276,
+      "domain_age_days": 8277,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -56,7 +56,7 @@
       "success_rate_7d": 0,
       "success_rate_30d": 0,
       "sample_size_7d": 7,
-      "sample_size_30d": 28,
+      "sample_size_30d": 29,
       "top_failure_stage": null
     },
     "freshness": {
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/chewy.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-16T15:59:30.855Z",
+    "generated_at": "2026-12-17T11:42:02.473Z",
     "signature": null,
-    "expires_at": "2026-12-17T15:59:30.855Z"
+    "expires_at": "2026-12-18T11:42:02.473Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "bQylDlvqgtHcV1-oV-JoroPT_Nc5i0_fYgnh-0S1UelxbllThNvVU_osGBfazg4moJ3RyyHqaGGc-nJGQjBuAQ",
-    "generated_at": "2026-12-16T15:59:30.855Z",
-    "expires_at": "2026-12-17T15:59:30.855Z"
+    "sig": "9TXzXpljwNy619McYElCEBBx2KzKrg3JFu-yu3CgOKQyNXZfq3mAl8whm10BlLxPVBpfhW2eb2FH9e4p0jscCA",
+    "generated_at": "2026-12-17T11:42:02.473Z",
+    "expires_at": "2026-12-18T11:42:02.473Z"
   }
 }
