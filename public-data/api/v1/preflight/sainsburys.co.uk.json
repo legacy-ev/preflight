@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "sainsburys.co.uk:2026-12-17T11:42:02.473Z:access:ACCESS_BLOCKED",
+        "evidence_id": "sainsburys.co.uk:2026-12-18T11:20:51.802Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "sainsburys.co.uk:2026-12-17T11:42:02.473Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "sainsburys.co.uk:2026-12-18T11:20:51.802Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "sainsburys.co.uk:2026-12-17T11:42:02.473Z:access:NO_DATA",
+        "evidence_id": "sainsburys.co.uk:2026-12-18T11:20:51.802Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "sainsburys.co.uk:2026-12-17T11:42:02.473Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "sainsburys.co.uk:2026-12-18T11:20:51.802Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "sainsburys.co.uk:2026-12-17T11:42:02.473Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "sainsburys.co.uk:2026-12-18T11:20:51.802Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,9 +64,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-17T11:42:02.454Z",
+      "feed_checked_at": "2026-12-18T11:20:51.784Z",
       "listed_on": [],
-      "domain_age_days": 11334,
+      "domain_age_days": 11335,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/sainsburys.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-17T11:42:02.473Z",
+    "generated_at": "2026-12-18T11:20:51.802Z",
     "signature": null,
-    "expires_at": "2026-12-18T11:42:02.473Z"
+    "expires_at": "2026-12-19T11:20:51.802Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "GpebxhFSZKc-I5ro3hDQrdQrZGRBccpvEMHD66tVQzTL0UduW3iTqAsHmNPRkm7iSTtOk8bNd8h4smDSHcs7Cw",
-    "generated_at": "2026-12-17T11:42:02.473Z",
-    "expires_at": "2026-12-18T11:42:02.473Z"
+    "sig": "87Z-6n4Nt-UU7_Sj5eZE-d0BQzrtM0Lisq7-qb_nFTKDfAEmiefr6EoRO4KjROyel_UDN-7Acond3OG-i4g6DA",
+    "generated_at": "2026-12-18T11:20:51.802Z",
+    "expires_at": "2026-12-19T11:20:51.802Z"
   }
 }

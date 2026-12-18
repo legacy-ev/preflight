@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "ebay.co.uk:2026-12-17T11:42:02.473Z:access:NO_DATA",
+        "evidence_id": "ebay.co.uk:2026-12-18T11:20:51.802Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "ebay.co.uk:2026-12-17T11:42:02.473Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "ebay.co.uk:2026-12-18T11:20:51.802Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "ebay.co.uk:2026-12-17T11:42:02.473Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "ebay.co.uk:2026-12-18T11:20:51.802Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-17T11:42:02.473Z",
+        "checked_at": "2026-12-18T11:20:51.802Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-17T11:42:02.454Z",
+      "feed_checked_at": "2026-12-18T11:20:51.784Z",
       "listed_on": [],
-      "domain_age_days": 10320,
+      "domain_age_days": 10321,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/ebay.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-17T11:42:02.473Z",
+    "generated_at": "2026-12-18T11:20:51.802Z",
     "signature": null,
-    "expires_at": "2026-12-18T11:42:02.473Z"
+    "expires_at": "2026-12-19T11:20:51.802Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "LEpbFf6liycSFPonsgosVAZm7qiZmfupgo2TNdKLxIFZ5vn0g3X5yLDMCu5Vq9YaY_E8RPCAFnZP1yoHmb38AA",
-    "generated_at": "2026-12-17T11:42:02.473Z",
-    "expires_at": "2026-12-18T11:42:02.473Z"
+    "sig": "itu06Oq-rkqp7pIKECOwo_GBjSUulBmcczdEye0q-RVqbVqA1Rsu16EFq9c9vDRBf6NimZbeuU79yMjtogpuAQ",
+    "generated_at": "2026-12-18T11:20:51.802Z",
+    "expires_at": "2026-12-19T11:20:51.802Z"
   }
 }

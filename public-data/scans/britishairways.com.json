@@ -1,29 +1,30 @@
 {
   "domain": "britishairways.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-17T11:42:02.473Z",
+  "checked_at": "2026-12-18T11:20:51.802Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-17T11:42:02.473Z",
+    "checked_at": "2026-12-18T11:20:51.802Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": null,
+    "domain_age_days": 10383,
     "lookalike_of": null,
     "rdap": {
-      "status": "timeout",
-      "http_status": null,
-      "domain_age_days": null
+      "status": "ok",
+      "http_status": 200,
+      "domain_age_days": 10383,
+      "checked_at": "2026-12-18T11:20:51.802Z"
     },
-    "feed_checked_at": "2026-12-17T11:42:02.454Z",
+    "feed_checked_at": "2026-12-18T11:20:51.784Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2026-12-17T11:42:02.473Z",
+    "checked_at": "2026-12-18T11:20:51.802Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 301,
@@ -40,14 +41,14 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 154,
+      "latency_ms": 82,
       "headers": {
         "server": {
           "value": "AkamaiGHost",
           "untrusted_evidence": true
         },
         "akamai-grn": {
-          "value": "0.6cc83017.1797507873.34ba2eab",
+          "value": "0.6cc83017.1797593005.4619bac2",
           "untrusted_evidence": true
         }
       }
@@ -55,7 +56,7 @@
     "request_count": 1
   },
   "route": {
-    "checked_at": "2026-12-17T11:42:02.473Z",
+    "checked_at": "2026-12-18T11:20:51.802Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -63,13 +64,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-17T11:42:02.473Z",
+    "checked_at": "2026-12-18T11:20:51.802Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-17T11:42:02.473Z",
+    "checked_at": "2026-12-18T11:20:51.802Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -87,7 +88,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "aborted_safety",
-      "attempted_at": "2026-12-17T11:42:02.473Z",
+      "attempted_at": "2026-12-18T11:20:51.802Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -97,10 +98,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-17T11:44:50.766Z",
+  "finished_at": "2026-12-18T11:23:32.410Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-17T11:42:02.473Z",
+      "checked_at": "2026-12-18T11:20:51.802Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -115,8 +116,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "britishairways.com:2026-12-17T11:42:02.473Z:access:NO_DATA": {
-      "checked_at": "2026-12-17T11:42:02.473Z",
+    "britishairways.com:2026-12-18T11:20:51.802Z:access:NO_DATA": {
+      "checked_at": "2026-12-18T11:20:51.802Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 301,
@@ -133,54 +134,56 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 154,
+        "latency_ms": 82,
         "headers": {
           "server": {
             "value": "AkamaiGHost",
             "untrusted_evidence": true
           },
           "akamai-grn": {
-            "value": "0.6cc83017.1797507873.34ba2eab",
+            "value": "0.6cc83017.1797593005.4619bac2",
             "untrusted_evidence": true
           }
         }
       },
       "request_count": 1
     },
-    "britishairways.com:2026-12-17T11:42:02.473Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2026-12-17T11:42:02.473Z",
+    "britishairways.com:2026-12-18T11:20:51.802Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-18T11:20:51.802Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": null,
+      "domain_age_days": 10383,
       "lookalike_of": null,
       "rdap": {
-        "status": "timeout",
-        "http_status": null,
-        "domain_age_days": null
+        "status": "ok",
+        "http_status": 200,
+        "domain_age_days": 10383,
+        "checked_at": "2026-12-18T11:20:51.802Z"
       },
-      "feed_checked_at": "2026-12-17T11:42:02.454Z",
+      "feed_checked_at": "2026-12-18T11:20:51.784Z",
       "listings": []
     },
-    "britishairways.com:2026-12-17T11:42:02.473Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-17T11:42:02.473Z",
+    "britishairways.com:2026-12-18T11:20:51.802Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-18T11:20:51.802Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": null,
+      "domain_age_days": 10383,
       "lookalike_of": null,
       "rdap": {
-        "status": "timeout",
-        "http_status": null,
-        "domain_age_days": null
+        "status": "ok",
+        "http_status": 200,
+        "domain_age_days": 10383,
+        "checked_at": "2026-12-18T11:20:51.802Z"
       },
-      "feed_checked_at": "2026-12-17T11:42:02.454Z",
+      "feed_checked_at": "2026-12-18T11:20:51.784Z",
       "listings": []
     }
   }
