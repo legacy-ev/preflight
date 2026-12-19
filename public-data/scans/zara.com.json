@@ -1,11 +1,11 @@
 {
   "domain": "zara.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2026-12-18T11:20:51.802Z",
+  "checked_at": "2026-12-19T10:48:12.153Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2026-12-18T11:20:51.802Z",
+    "checked_at": "2026-12-19T10:48:12.153Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
@@ -19,11 +19,11 @@
       "http_status": 429,
       "domain_age_days": null
     },
-    "feed_checked_at": "2026-12-18T11:20:51.784Z",
+    "feed_checked_at": "2026-12-19T10:48:12.128Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2026-12-18T11:20:51.802Z",
+    "checked_at": "2026-12-19T10:48:12.153Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 403,
@@ -40,7 +40,7 @@
       "challenge": true,
       "block_page": true,
       "truncated": false,
-      "latency_ms": 91,
+      "latency_ms": 53,
       "headers": {
         "content-type": {
           "value": "text/html",
@@ -51,7 +51,7 @@
     "request_count": 1
   },
   "route": {
-    "checked_at": "2026-12-18T11:20:51.802Z",
+    "checked_at": "2026-12-19T10:48:12.153Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -59,13 +59,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2026-12-18T11:20:51.802Z",
+    "checked_at": "2026-12-19T10:48:12.153Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2026-12-18T11:20:51.802Z",
+    "checked_at": "2026-12-19T10:48:12.153Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -83,7 +83,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "aborted_safety",
-      "attempted_at": "2026-12-18T11:20:51.802Z",
+      "attempted_at": "2026-12-19T10:48:12.153Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -93,10 +93,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2026-12-18T11:21:34.963Z",
+  "finished_at": "2026-12-19T10:48:54.598Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2026-12-18T11:20:51.802Z",
+      "checked_at": "2026-12-19T10:48:12.153Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -111,8 +111,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "zara.com:2026-12-18T11:20:51.802Z:access:ACCESS_BLOCKED": {
-      "checked_at": "2026-12-18T11:20:51.802Z",
+    "zara.com:2026-12-19T10:48:12.153Z:access:ACCESS_BLOCKED": {
+      "checked_at": "2026-12-19T10:48:12.153Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 403,
@@ -129,7 +129,7 @@
         "challenge": true,
         "block_page": true,
         "truncated": false,
-        "latency_ms": 91,
+        "latency_ms": 53,
         "headers": {
           "content-type": {
             "value": "text/html",
@@ -139,8 +139,8 @@
       },
       "request_count": 1
     },
-    "zara.com:2026-12-18T11:20:51.802Z:access:ACCESS_CHALLENGE_PAGE": {
-      "checked_at": "2026-12-18T11:20:51.802Z",
+    "zara.com:2026-12-19T10:48:12.153Z:access:ACCESS_CHALLENGE_PAGE": {
+      "checked_at": "2026-12-19T10:48:12.153Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 403,
@@ -157,7 +157,7 @@
         "challenge": true,
         "block_page": true,
         "truncated": false,
-        "latency_ms": 91,
+        "latency_ms": 53,
         "headers": {
           "content-type": {
             "value": "text/html",
@@ -167,8 +167,8 @@
       },
       "request_count": 1
     },
-    "zara.com:2026-12-18T11:20:51.802Z:access:NO_DATA": {
-      "checked_at": "2026-12-18T11:20:51.802Z",
+    "zara.com:2026-12-19T10:48:12.153Z:access:NO_DATA": {
+      "checked_at": "2026-12-19T10:48:12.153Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 403,
@@ -185,7 +185,7 @@
         "challenge": true,
         "block_page": true,
         "truncated": false,
-        "latency_ms": 91,
+        "latency_ms": 53,
         "headers": {
           "content-type": {
             "value": "text/html",
@@ -195,8 +195,8 @@
       },
       "request_count": 1
     },
-    "zara.com:2026-12-18T11:20:51.802Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2026-12-18T11:20:51.802Z",
+    "zara.com:2026-12-19T10:48:12.153Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2026-12-19T10:48:12.153Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
@@ -210,11 +210,11 @@
         "http_status": 429,
         "domain_age_days": null
       },
-      "feed_checked_at": "2026-12-18T11:20:51.784Z",
+      "feed_checked_at": "2026-12-19T10:48:12.128Z",
       "listings": []
     },
-    "zara.com:2026-12-18T11:20:51.802Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2026-12-18T11:20:51.802Z",
+    "zara.com:2026-12-19T10:48:12.153Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2026-12-19T10:48:12.153Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
@@ -228,7 +228,7 @@
         "http_status": 429,
         "domain_age_days": null
       },
-      "feed_checked_at": "2026-12-18T11:20:51.784Z",
+      "feed_checked_at": "2026-12-19T10:48:12.128Z",
       "listings": []
     }
   }

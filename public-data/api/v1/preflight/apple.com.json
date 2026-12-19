@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "apple.com:2026-12-18T11:20:51.802Z:access:NO_DATA",
+        "evidence_id": "apple.com:2026-12-19T10:48:12.153Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-18T11:20:51.802Z",
+        "checked_at": "2026-12-19T10:48:12.153Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "apple.com:2026-12-18T11:20:51.802Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "apple.com:2026-12-19T10:48:12.153Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-18T11:20:51.802Z",
+        "checked_at": "2026-12-19T10:48:12.153Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "apple.com:2026-12-18T11:20:51.802Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "apple.com:2026-12-19T10:48:12.153Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-18T11:20:51.802Z",
+        "checked_at": "2026-12-19T10:48:12.153Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-18T11:20:51.784Z",
+      "feed_checked_at": "2026-12-19T10:48:12.128Z",
       "listed_on": [],
-      "domain_age_days": 14547,
+      "domain_age_days": 14548,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/apple.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-18T11:20:51.802Z",
+    "generated_at": "2026-12-19T10:48:12.153Z",
     "signature": null,
-    "expires_at": "2026-12-19T11:20:51.802Z"
+    "expires_at": "2026-12-20T10:48:12.153Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "Gv3O-A5PZD9DLBRXjGs3cogMt8WmCfD4gkLLi3W8Fd5qOgOItMC1u-kfdBuWGue6LH7ox48is-n7BKSNvu2yDA",
-    "generated_at": "2026-12-18T11:20:51.802Z",
-    "expires_at": "2026-12-19T11:20:51.802Z"
+    "sig": "0xg8OrSK0sdWMMh1q9BxRd5AbjL-RvECosjso7wu-OibyNC2OnOn0Zr18F6nROLNJUJ8yavfKxnuexkAm3dACw",
+    "generated_at": "2026-12-19T10:48:12.153Z",
+    "expires_at": "2026-12-20T10:48:12.153Z"
   }
 }
