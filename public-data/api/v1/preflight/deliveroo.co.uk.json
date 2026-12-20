@@ -10,9 +10,9 @@
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "deliveroo.co.uk:2026-12-19T10:48:12.153Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "deliveroo.co.uk:2026-12-20T10:52:05.125Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-19T10:48:12.153Z",
+        "checked_at": "2026-12-20T10:52:05.125Z",
         "ttl_seconds": 3600
       }
     ],
@@ -37,9 +37,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-19T10:48:12.128Z",
+      "feed_checked_at": "2026-12-20T10:52:05.105Z",
       "listed_on": [],
-      "domain_age_days": 5295,
+      "domain_age_days": 5296,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -61,15 +61,15 @@
       "retry": "/preflight/api/v1/preflight/deliveroo.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-19T10:48:12.153Z",
+    "generated_at": "2026-12-20T10:52:05.125Z",
     "signature": null,
-    "expires_at": "2026-12-20T10:48:12.153Z"
+    "expires_at": "2026-12-21T10:52:05.125Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "bi1mpXkcwOpShKjBAsUOpOD9rnsXx_SVf-AGGXYNQeXEgvxcKC5WaXx5HScOPPVHeI57TjnjyR9xhSpEFA1fBg",
-    "generated_at": "2026-12-19T10:48:12.153Z",
-    "expires_at": "2026-12-20T10:48:12.153Z"
+    "sig": "wYYoAEUHLty5GPJv2k1FGlm4AonewdQ0KYdNxMgj2gdlR-VMnBYr53z-0zD5oK4-5Uwqt7J-CI-6zzHJB2qABQ",
+    "generated_at": "2026-12-20T10:52:05.125Z",
+    "expires_at": "2026-12-21T10:52:05.125Z"
   }
 }
