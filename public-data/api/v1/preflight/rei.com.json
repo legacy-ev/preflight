@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "rei.com:2026-12-21T13:00:08.268Z:access:ACCESS_BLOCKED",
+        "evidence_id": "rei.com:2026-12-22T12:43:45.682Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "rei.com:2026-12-21T13:00:08.268Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "rei.com:2026-12-22T12:43:45.682Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "rei.com:2026-12-21T13:00:08.268Z:access:NO_DATA",
+        "evidence_id": "rei.com:2026-12-22T12:43:45.682Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "rei.com:2026-12-21T13:00:08.268Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "rei.com:2026-12-22T12:43:45.682Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "rei.com:2026-12-21T13:00:08.268Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "rei.com:2026-12-22T12:43:45.682Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,9 +64,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-21T13:00:08.254Z",
+      "feed_checked_at": "2026-12-22T12:43:45.667Z",
       "listed_on": [],
-      "domain_age_days": 11240,
+      "domain_age_days": 11241,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/rei.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-21T13:00:08.268Z",
+    "generated_at": "2026-12-22T12:43:45.682Z",
     "signature": null,
-    "expires_at": "2026-12-22T13:00:08.268Z"
+    "expires_at": "2026-12-23T12:43:45.682Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "vHzZ6CDdpcW7S6Y5PXJEE-LF1utIkE2iEIhbYDtXx6sDjz0XDLCnfLWxxCeFE1N-a_Iki-tqWHHzuN6loQYjAA",
-    "generated_at": "2026-12-21T13:00:08.268Z",
-    "expires_at": "2026-12-22T13:00:08.268Z"
+    "sig": "CP2Lh2wUpmlYGYtQZDK__79_7PLtCvx7Qgjz013m0GWXcHNx5t51l9ZZLFYcICMU-kwoWgPWixngh1RAszm3Dg",
+    "generated_at": "2026-12-22T12:43:45.682Z",
+    "expires_at": "2026-12-23T12:43:45.682Z"
   }
 }

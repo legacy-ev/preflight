@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "uniqlo.com:2026-12-21T13:00:08.268Z:access:NO_DATA",
+        "evidence_id": "uniqlo.com:2026-12-22T12:43:45.682Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "uniqlo.com:2026-12-21T13:00:08.268Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "uniqlo.com:2026-12-22T12:43:45.682Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "uniqlo.com:2026-12-21T13:00:08.268Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "uniqlo.com:2026-12-22T12:43:45.682Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-21T13:00:08.268Z",
+        "checked_at": "2026-12-22T12:43:45.682Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-21T13:00:08.254Z",
+      "feed_checked_at": "2026-12-22T12:43:45.667Z",
       "listed_on": [],
-      "domain_age_days": 10220,
+      "domain_age_days": 10221,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/uniqlo.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-21T13:00:08.268Z",
+    "generated_at": "2026-12-22T12:43:45.682Z",
     "signature": null,
-    "expires_at": "2026-12-22T13:00:08.268Z"
+    "expires_at": "2026-12-23T12:43:45.682Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "wZ9GDI3FxF0ZyCGgYDtBISc6NmyNFwngbWJYyqYYOF5wfoosX-mY4_OhTH3GQPn9phOpLwzvmd0tijV2wBenBw",
-    "generated_at": "2026-12-21T13:00:08.268Z",
-    "expires_at": "2026-12-22T13:00:08.268Z"
+    "sig": "-qfqJfpclCJbYjDxM5QyBcYIFWgKC7dMYuSNrqNs5lkfCWceHMe1yaV6VcioD43AqXfs1m3DjX3lg_mzG3n0Bw",
+    "generated_at": "2026-12-22T12:43:45.682Z",
+    "expires_at": "2026-12-23T12:43:45.682Z"
   }
 }
