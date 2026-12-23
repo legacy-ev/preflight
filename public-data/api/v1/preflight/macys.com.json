@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "macys.com:2026-12-22T12:43:45.682Z:access:NO_DATA",
+        "evidence_id": "macys.com:2026-12-23T12:20:44.227Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-22T12:43:45.682Z",
+        "checked_at": "2026-12-23T12:20:44.227Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "macys.com:2026-12-22T12:43:45.682Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "macys.com:2026-12-23T12:20:44.227Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-22T12:43:45.682Z",
+        "checked_at": "2026-12-23T12:20:44.227Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "macys.com:2026-12-22T12:43:45.682Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "macys.com:2026-12-23T12:20:44.227Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-22T12:43:45.682Z",
+        "checked_at": "2026-12-23T12:20:44.227Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,16 +46,16 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-22T12:43:45.667Z",
+      "feed_checked_at": "2026-12-23T12:20:44.203Z",
       "listed_on": [],
-      "domain_age_days": 12006,
+      "domain_age_days": 12007,
       "lookalike_of": null,
       "injection_findings": []
     },
     "outcomes": {
       "success_rate_7d": 0,
       "success_rate_30d": 0,
-      "sample_size_7d": 7,
+      "sample_size_7d": 8,
       "sample_size_30d": 29,
       "top_failure_stage": null
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/macys.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-22T12:43:45.682Z",
+    "generated_at": "2026-12-23T12:20:44.227Z",
     "signature": null,
-    "expires_at": "2026-12-23T12:43:45.682Z"
+    "expires_at": "2026-12-24T12:20:44.227Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "1ec2bCo9BltMbFf4-Nr5akErCCBI3gjy2iDD3uHXSaARjh78rx4kHJFEZoeZ0vUYIJ7B9JEKnBlW5_DK6jOOCw",
-    "generated_at": "2026-12-22T12:43:45.682Z",
-    "expires_at": "2026-12-23T12:43:45.682Z"
+    "sig": "dBXxa3H9qp3qhuTlLcUHgCsbNm1yHa3D3q0MQXZxennGsjM7eiiwaVlxftDKjAlDWw4vSZm8JvDjSPEQ2EN7Bw",
+    "generated_at": "2026-12-23T12:20:44.227Z",
+    "expires_at": "2026-12-24T12:20:44.227Z"
   }
 }
