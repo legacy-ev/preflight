@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "boots.com:2026-12-23T12:20:44.227Z:access:NO_DATA",
+        "evidence_id": "boots.com:2026-12-24T12:29:57.912Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-23T12:20:44.227Z",
+        "checked_at": "2026-12-24T12:29:57.912Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "boots.com:2026-12-23T12:20:44.227Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "boots.com:2026-12-24T12:29:57.912Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-23T12:20:44.227Z",
+        "checked_at": "2026-12-24T12:29:57.912Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "boots.com:2026-12-23T12:20:44.227Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "boots.com:2026-12-24T12:29:57.912Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-23T12:20:44.227Z",
+        "checked_at": "2026-12-24T12:29:57.912Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,16 +46,16 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-23T12:20:44.203Z",
+      "feed_checked_at": "2026-12-24T12:29:57.893Z",
       "listed_on": [],
-      "domain_age_days": 11523,
+      "domain_age_days": 11524,
       "lookalike_of": null,
       "injection_findings": []
     },
     "outcomes": {
       "success_rate_7d": 0,
       "success_rate_30d": 0,
-      "sample_size_7d": 8,
+      "sample_size_7d": 7,
       "sample_size_30d": 29,
       "top_failure_stage": null
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/boots.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-23T12:20:44.227Z",
+    "generated_at": "2026-12-24T12:29:57.912Z",
     "signature": null,
-    "expires_at": "2026-12-24T12:20:44.227Z"
+    "expires_at": "2026-12-25T12:29:57.912Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "CX-jx9cfrnl2Mqu8pf-LiqdmLPdzQbqNHkz92Y-fPcb3l1XojHPComFgU0SkYBHu41oN1hKsFRU-ouXVDqH0Bg",
-    "generated_at": "2026-12-23T12:20:44.227Z",
-    "expires_at": "2026-12-24T12:20:44.227Z"
+    "sig": "r1Q5R3P70iaLcr_cNBS_WGFMlKP459l0IDxQVloAL6bG62O3tX3D9oAnlU6IywDV17X9d4TPleG-8cDAoirJBA",
+    "generated_at": "2026-12-24T12:29:57.912Z",
+    "expires_at": "2026-12-25T12:29:57.912Z"
   }
 }
