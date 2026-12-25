@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "asda.com:2026-12-24T12:29:57.912Z:access:NO_DATA",
+        "evidence_id": "asda.com:2026-12-25T12:15:56.455Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "asda.com:2026-12-24T12:29:57.912Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "asda.com:2026-12-25T12:15:56.455Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "asda.com:2026-12-24T12:29:57.912Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "asda.com:2026-12-25T12:15:56.455Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-24T12:29:57.893Z",
+      "feed_checked_at": "2026-12-25T12:15:56.435Z",
       "listed_on": [],
-      "domain_age_days": 10401,
+      "domain_age_days": null,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/asda.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-24T12:29:57.912Z",
+    "generated_at": "2026-12-25T12:15:56.455Z",
     "signature": null,
-    "expires_at": "2026-12-25T12:29:57.912Z"
+    "expires_at": "2026-12-26T12:15:56.455Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "HyKk4p_-3Q0Sq4E44r4MdiGC9ul31o6tpm9uN4764cX5qqcGYPaRYZxobaoBps4qa7zP1Q5RI7AsKHPzbRBYAg",
-    "generated_at": "2026-12-24T12:29:57.912Z",
-    "expires_at": "2026-12-25T12:29:57.912Z"
+    "sig": "nBuV-My22_tzbwGqmzP98S3rZD2sby1sikgV6m1Se34ZRs_wxmImEnJzsTi55froQTs4UE1lSv9kAEsDnTB1DQ",
+    "generated_at": "2026-12-25T12:15:56.455Z",
+    "expires_at": "2026-12-26T12:15:56.455Z"
   }
 }

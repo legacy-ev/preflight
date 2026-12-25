@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "currys.co.uk:2026-12-24T12:29:57.912Z:access:ACCESS_BLOCKED",
+        "evidence_id": "currys.co.uk:2026-12-25T12:15:56.455Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "currys.co.uk:2026-12-24T12:29:57.912Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "currys.co.uk:2026-12-25T12:15:56.455Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "currys.co.uk:2026-12-24T12:29:57.912Z:access:NO_DATA",
+        "evidence_id": "currys.co.uk:2026-12-25T12:15:56.455Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "currys.co.uk:2026-12-24T12:29:57.912Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "currys.co.uk:2026-12-25T12:15:56.455Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "currys.co.uk:2026-12-24T12:29:57.912Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "currys.co.uk:2026-12-25T12:15:56.455Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-24T12:29:57.912Z",
+        "checked_at": "2026-12-25T12:15:56.455Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,9 +64,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-24T12:29:57.893Z",
+      "feed_checked_at": "2026-12-25T12:15:56.435Z",
       "listed_on": [],
-      "domain_age_days": 10997,
+      "domain_age_days": 10998,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/currys.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-24T12:29:57.912Z",
+    "generated_at": "2026-12-25T12:15:56.455Z",
     "signature": null,
-    "expires_at": "2026-12-25T12:29:57.912Z"
+    "expires_at": "2026-12-26T12:15:56.455Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "3EqfvKi1oh5Ts9blulieAq9i6CEaY4pVsjsjM53CVE2hzlecB4AhBxOblHU0Q3WEOfoxw9VLBOuAotuNRHT2CQ",
-    "generated_at": "2026-12-24T12:29:57.912Z",
-    "expires_at": "2026-12-25T12:29:57.912Z"
+    "sig": "__uIRYbsW9yvFO5ofqn5vSr22tA7HDyKwy8aOd_LFMU1BLiB7pASLX-FvQ_slOI4G-KKOPEpMD1rs2Xn7IwjCw",
+    "generated_at": "2026-12-25T12:15:56.455Z",
+    "expires_at": "2026-12-26T12:15:56.455Z"
   }
 }
