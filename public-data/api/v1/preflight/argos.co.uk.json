@@ -10,45 +10,45 @@
         "code": "ACCESS_BLOCKED",
         "severity": "caution",
         "text": "The probe received an access block; this may be specific to PreflightBot.",
-        "evidence_id": "argos.co.uk:2026-12-25T12:15:56.455Z:access:ACCESS_BLOCKED",
+        "evidence_id": "argos.co.uk:2026-12-26T11:42:37.733Z:access:ACCESS_BLOCKED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-25T12:15:56.455Z",
+        "checked_at": "2026-12-26T11:42:37.733Z",
         "ttl_seconds": 86400
       },
       {
         "code": "ACCESS_CHALLENGE_PAGE",
         "severity": "caution",
         "text": "A challenge or interstitial was detected; no bypass was attempted.",
-        "evidence_id": "argos.co.uk:2026-12-25T12:15:56.455Z:access:ACCESS_CHALLENGE_PAGE",
+        "evidence_id": "argos.co.uk:2026-12-26T11:42:37.733Z:access:ACCESS_CHALLENGE_PAGE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-25T12:15:56.455Z",
+        "checked_at": "2026-12-26T11:42:37.733Z",
         "ttl_seconds": 86400
       },
       {
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "argos.co.uk:2026-12-25T12:15:56.455Z:access:NO_DATA",
+        "evidence_id": "argos.co.uk:2026-12-26T11:42:37.733Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-25T12:15:56.455Z",
+        "checked_at": "2026-12-26T11:42:37.733Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "argos.co.uk:2026-12-25T12:15:56.455Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "argos.co.uk:2026-12-26T11:42:37.733Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-25T12:15:56.455Z",
+        "checked_at": "2026-12-26T11:42:37.733Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "argos.co.uk:2026-12-25T12:15:56.455Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "argos.co.uk:2026-12-26T11:42:37.733Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-25T12:15:56.455Z",
+        "checked_at": "2026-12-26T11:42:37.733Z",
         "ttl_seconds": 3600
       }
     ],
@@ -64,7 +64,7 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-25T12:15:56.435Z",
+      "feed_checked_at": "2026-12-26T11:42:37.709Z",
       "listed_on": [],
       "domain_age_days": null,
       "lookalike_of": null,
@@ -88,15 +88,15 @@
       "retry": "/preflight/api/v1/preflight/argos.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-25T12:15:56.455Z",
+    "generated_at": "2026-12-26T11:42:37.733Z",
     "signature": null,
-    "expires_at": "2026-12-26T12:15:56.455Z"
+    "expires_at": "2026-12-27T11:42:37.733Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "t3LEE5F1RMqtV1t_DQkccDrLSkyRjqHZc7RXYNRK6rmg8Ci8yy99q-S-Szb84ytOrkX_AFzDO3o4uKNsLFijBA",
-    "generated_at": "2026-12-25T12:15:56.455Z",
-    "expires_at": "2026-12-26T12:15:56.455Z"
+    "sig": "Eczo92xU6D36tIULkg5uOfFJ5Lqu9y56XhDeI0m9uiUO8Jk0mjNr94QSfbcDXoOU8CfNjt-sKjdPnPXakasxAg",
+    "generated_at": "2026-12-26T11:42:37.733Z",
+    "expires_at": "2026-12-27T11:42:37.733Z"
   }
 }
