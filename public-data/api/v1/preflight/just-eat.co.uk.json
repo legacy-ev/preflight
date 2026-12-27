@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "just-eat.co.uk:2026-12-26T11:42:37.733Z:access:NO_DATA",
+        "evidence_id": "just-eat.co.uk:2026-12-27T11:49:30.348Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-26T11:42:37.733Z",
+        "checked_at": "2026-12-27T11:49:30.348Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "just-eat.co.uk:2026-12-26T11:42:37.733Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "just-eat.co.uk:2026-12-27T11:49:30.348Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-26T11:42:37.733Z",
+        "checked_at": "2026-12-27T11:49:30.348Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "just-eat.co.uk:2026-12-26T11:42:37.733Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "just-eat.co.uk:2026-12-27T11:49:30.348Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-26T11:42:37.733Z",
+        "checked_at": "2026-12-27T11:49:30.348Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-26T11:42:37.709Z",
+      "feed_checked_at": "2026-12-27T11:49:30.331Z",
       "listed_on": [],
-      "domain_age_days": 8306,
+      "domain_age_days": 8307,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/just-eat.co.uk.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-26T11:42:37.733Z",
+    "generated_at": "2026-12-27T11:49:30.348Z",
     "signature": null,
-    "expires_at": "2026-12-27T11:42:37.733Z"
+    "expires_at": "2026-12-28T11:49:30.348Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "4-JjyASoV0wKobbAJh2z22iX9LJTDqir-dDAt7rkWDarL5_eMetU6D2VkT2v768HM466hbJ878ozBVh8wQmQCw",
-    "generated_at": "2026-12-26T11:42:37.733Z",
-    "expires_at": "2026-12-27T11:42:37.733Z"
+    "sig": "UBF8ol0GX9GDNvXg7PcMscAb9kBpQAOUBTEuZeUV1-85dIr3aY6x7slg41uum0O4Dk4g2_RNHMxX32Xow1X_CQ",
+    "generated_at": "2026-12-27T11:49:30.348Z",
+    "expires_at": "2026-12-28T11:49:30.348Z"
   }
 }

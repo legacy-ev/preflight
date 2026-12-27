@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "homedepot.com:2026-12-26T11:42:37.733Z:access:NO_DATA",
+        "evidence_id": "homedepot.com:2026-12-27T11:49:30.348Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-26T11:42:37.733Z",
+        "checked_at": "2026-12-27T11:49:30.348Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "homedepot.com:2026-12-26T11:42:37.733Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "homedepot.com:2026-12-27T11:49:30.348Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-26T11:42:37.733Z",
+        "checked_at": "2026-12-27T11:49:30.348Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "homedepot.com:2026-12-26T11:42:37.733Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "homedepot.com:2026-12-27T11:49:30.348Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-26T11:42:37.733Z",
+        "checked_at": "2026-12-27T11:49:30.348Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-26T11:42:37.709Z",
+      "feed_checked_at": "2026-12-27T11:49:30.331Z",
       "listed_on": [],
-      "domain_age_days": null,
+      "domain_age_days": 12563,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/homedepot.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-26T11:42:37.733Z",
+    "generated_at": "2026-12-27T11:49:30.348Z",
     "signature": null,
-    "expires_at": "2026-12-27T11:42:37.733Z"
+    "expires_at": "2026-12-28T11:49:30.348Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "XWIhWIbOFNDSJSoaxPts8e4DEC39caZaXFtd-8IkMBQx_sYQltwV0bso1z9IocwsF9Mnjzh0lsNqe68amY7IDg",
-    "generated_at": "2026-12-26T11:42:37.733Z",
-    "expires_at": "2026-12-27T11:42:37.733Z"
+    "sig": "sO00xaFcAKq0opJT-mG0bCUZvGsDkzylyusdO18nfNH3-cLjSKNp5-KMUcL1InvpMzh-K7OPYr8IiTWPdoM8Dw",
+    "generated_at": "2026-12-27T11:49:30.348Z",
+    "expires_at": "2026-12-28T11:49:30.348Z"
   }
 }
