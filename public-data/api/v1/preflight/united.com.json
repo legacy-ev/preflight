@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "united.com:2026-12-27T11:49:30.348Z:access:NO_DATA",
+        "evidence_id": "united.com:2026-12-28T14:20:26.672Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-27T11:49:30.348Z",
+        "checked_at": "2026-12-28T14:20:26.672Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "united.com:2026-12-27T11:49:30.348Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "united.com:2026-12-28T14:20:26.672Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-27T11:49:30.348Z",
+        "checked_at": "2026-12-28T14:20:26.672Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "united.com:2026-12-27T11:49:30.348Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "united.com:2026-12-28T14:20:26.672Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-27T11:49:30.348Z",
+        "checked_at": "2026-12-28T14:20:26.672Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-27T11:49:30.331Z",
+      "feed_checked_at": "2026-12-28T14:20:26.657Z",
       "listed_on": [],
-      "domain_age_days": 10237,
+      "domain_age_days": 10238,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -56,7 +56,7 @@
       "success_rate_7d": 0,
       "success_rate_30d": 0,
       "sample_size_7d": 7,
-      "sample_size_30d": 29,
+      "sample_size_30d": 28,
       "top_failure_stage": null
     },
     "freshness": {
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/united.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-27T11:49:30.348Z",
+    "generated_at": "2026-12-28T14:20:26.672Z",
     "signature": null,
-    "expires_at": "2026-12-28T11:49:30.348Z"
+    "expires_at": "2026-12-29T14:20:26.672Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "GoAto3ywSsy3RGoKZPGySGDvltCryPu3yoG6WKJ64mYVTyu1vd5m3cvudexBj-Naub9QkaVn5H2F7-Z3Eo1HDQ",
-    "generated_at": "2026-12-27T11:49:30.348Z",
-    "expires_at": "2026-12-28T11:49:30.348Z"
+    "sig": "pYwmuq5bcThsZx6QMNXFpmMQizZgmzgHIIrE3Os2CdWIqhJ6qAk7KaIW_TEnulv4uKE7nEcM9ZiNrVH1aPIdCA",
+    "generated_at": "2026-12-28T14:20:26.672Z",
+    "expires_at": "2026-12-29T14:20:26.672Z"
   }
 }
