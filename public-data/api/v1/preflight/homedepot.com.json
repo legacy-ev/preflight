@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "homedepot.com:2026-12-28T14:20:26.672Z:access:NO_DATA",
+        "evidence_id": "homedepot.com:2026-12-29T13:33:37.115Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "homedepot.com:2026-12-28T14:20:26.672Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "homedepot.com:2026-12-29T13:33:37.115Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "homedepot.com:2026-12-28T14:20:26.672Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "homedepot.com:2026-12-29T13:33:37.115Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-28T14:20:26.657Z",
+      "feed_checked_at": "2026-12-29T13:33:37.063Z",
       "listed_on": [],
-      "domain_age_days": 12564,
+      "domain_age_days": 12565,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -56,7 +56,7 @@
       "success_rate_7d": 0,
       "success_rate_30d": 0,
       "sample_size_7d": 7,
-      "sample_size_30d": 28,
+      "sample_size_30d": 29,
       "top_failure_stage": null
     },
     "freshness": {
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/homedepot.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-28T14:20:26.672Z",
+    "generated_at": "2026-12-29T13:33:37.115Z",
     "signature": null,
-    "expires_at": "2026-12-29T14:20:26.672Z"
+    "expires_at": "2026-12-30T13:33:37.115Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "Zfps4J5qQ-aw6447ICgR5gmoAnxqKZhtIyBTOFijpSVM2krhpQmBnxURpznz4aJYzIjCX1RzMMamMy9dV7n1BQ",
-    "generated_at": "2026-12-28T14:20:26.672Z",
-    "expires_at": "2026-12-29T14:20:26.672Z"
+    "sig": "cOjf3X7cS1-A4dQVjlgXSj4Zc-raNcDXmI9fISj-IBcfQJfKm4al6LU9T80cPBb4Lhc0AMlEq4oR0TJYDZOGBQ",
+    "generated_at": "2026-12-29T13:33:37.115Z",
+    "expires_at": "2026-12-30T13:33:37.115Z"
   }
 }

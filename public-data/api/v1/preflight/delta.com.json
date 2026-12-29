@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "delta.com:2026-12-28T14:20:26.672Z:access:NO_DATA",
+        "evidence_id": "delta.com:2026-12-29T13:33:37.115Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "delta.com:2026-12-28T14:20:26.672Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "delta.com:2026-12-29T13:33:37.115Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "delta.com:2026-12-28T14:20:26.672Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "delta.com:2026-12-29T13:33:37.115Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-28T14:20:26.657Z",
+      "feed_checked_at": "2026-12-29T13:33:37.063Z",
       "listed_on": [],
-      "domain_age_days": 12088,
+      "domain_age_days": 12089,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -56,7 +56,7 @@
       "success_rate_7d": 0,
       "success_rate_30d": 0,
       "sample_size_7d": 7,
-      "sample_size_30d": 28,
+      "sample_size_30d": 29,
       "top_failure_stage": null
     },
     "freshness": {
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/delta.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-28T14:20:26.672Z",
+    "generated_at": "2026-12-29T13:33:37.115Z",
     "signature": null,
-    "expires_at": "2026-12-29T14:20:26.672Z"
+    "expires_at": "2026-12-30T13:33:37.115Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "N-viNUx6_HQzcHpXr6P1HR5-kY_hJ10gPXxzk4b1T6fWR7UWG6cSdQrcJdgY9XLYXM9EDQ2XQQkVK9YaN_oIDw",
-    "generated_at": "2026-12-28T14:20:26.672Z",
-    "expires_at": "2026-12-29T14:20:26.672Z"
+    "sig": "r-zucEDNX-tBFWg-42NbPM8owHeoiBdaSzeEtj9eZQL5m92l15oJJNUMBXGQGuoqO1er6U4QW5FRpLoceHiyBA",
+    "generated_at": "2026-12-29T13:33:37.115Z",
+    "expires_at": "2026-12-30T13:33:37.115Z"
   }
 }

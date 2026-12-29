@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "ulta.com:2026-12-28T14:20:26.672Z:access:NO_DATA",
+        "evidence_id": "ulta.com:2026-12-29T13:33:37.115Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "ulta.com:2026-12-28T14:20:26.672Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "ulta.com:2026-12-29T13:33:37.115Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "ulta.com:2026-12-28T14:20:26.672Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "ulta.com:2026-12-29T13:33:37.115Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-28T14:20:26.672Z",
+        "checked_at": "2026-12-29T13:33:37.115Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-28T14:20:26.657Z",
+      "feed_checked_at": "2026-12-29T13:33:37.063Z",
       "listed_on": [],
-      "domain_age_days": 10531,
+      "domain_age_days": 10532,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -56,7 +56,7 @@
       "success_rate_7d": 0,
       "success_rate_30d": 0,
       "sample_size_7d": 7,
-      "sample_size_30d": 28,
+      "sample_size_30d": 29,
       "top_failure_stage": null
     },
     "freshness": {
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/ulta.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-28T14:20:26.672Z",
+    "generated_at": "2026-12-29T13:33:37.115Z",
     "signature": null,
-    "expires_at": "2026-12-29T14:20:26.672Z"
+    "expires_at": "2026-12-30T13:33:37.115Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "Ljtpyzj6rOdtIQd4pr1iETvV3mrI_ek7b1Qz00E8RhOJeNS4T_AudBiFmgF1m3e4iuD80LA4_13BLYBiRF-BDw",
-    "generated_at": "2026-12-28T14:20:26.672Z",
-    "expires_at": "2026-12-29T14:20:26.672Z"
+    "sig": "jsGw7IzPuldOMGpkpyThI7xp9XV0YNMkkmLlDOxDMJwrIxlEDxQ-JQ3rJgMMq2KKraFIPhFawUFzW8msbnwlCQ",
+    "generated_at": "2026-12-29T13:33:37.115Z",
+    "expires_at": "2026-12-30T13:33:37.115Z"
   }
 }
