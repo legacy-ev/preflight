@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "expedia.com:2026-12-31T13:08:44.343Z:access:NO_DATA",
+        "evidence_id": "expedia.com:2027-01-01T13:41:22.359Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-31T13:08:44.343Z",
+        "checked_at": "2027-01-01T13:41:22.359Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "expedia.com:2026-12-31T13:08:44.343Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "expedia.com:2027-01-01T13:41:22.359Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-31T13:08:44.343Z",
+        "checked_at": "2027-01-01T13:41:22.359Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "expedia.com:2026-12-31T13:08:44.343Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "expedia.com:2027-01-01T13:41:22.359Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-31T13:08:44.343Z",
+        "checked_at": "2027-01-01T13:41:22.359Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-31T13:08:44.323Z",
+      "feed_checked_at": "2027-01-01T13:41:22.336Z",
       "listed_on": [],
-      "domain_age_days": 11359,
+      "domain_age_days": 11360,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/expedia.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-31T13:08:44.343Z",
+    "generated_at": "2027-01-01T13:41:22.359Z",
     "signature": null,
-    "expires_at": "2027-01-01T13:08:44.343Z"
+    "expires_at": "2027-01-02T13:41:22.359Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "x31XRIuQQzRhu-y_q5BglGnJnoZ4-pL2I8P7Z4Zm8HPVJPVwPU7pM8R4gMQvZRlfu7uRV2x9CpUIAI165xTTAA",
-    "generated_at": "2026-12-31T13:08:44.343Z",
-    "expires_at": "2027-01-01T13:08:44.343Z"
+    "sig": "6S9aDdGDceLF7FEs2F8AwXxRzPywz-D380_GC5aM2UmTM5p2QORs_WLBbyw45NVww_mp0O-uYLgZDMTuvbF1DQ",
+    "generated_at": "2027-01-01T13:41:22.359Z",
+    "expires_at": "2027-01-02T13:41:22.359Z"
   }
 }

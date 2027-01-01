@@ -1,5 +1,17 @@
 [
   {
+    "at": "2027-01-01T13:41:22.359Z",
+    "domain": "deliveroo.co.uk",
+    "from": "CAUTION",
+    "to": "CAUTION",
+    "reason_codes": [
+      "DATA_INCOMPLETE",
+      "INDEPENDENT_SAFETY_UNVERIFIED"
+    ],
+    "prev_hash": "96c8b7f66f5cc6cefa9943937db5706eff37af9b7fa2b2c643555cce3c887939",
+    "hash": "e1c1aa7cfad43872052e072497e2783311c0de528f0dc516200b972052e7f7b5"
+  },
+  {
     "at": "2026-12-26T11:42:37.733Z",
     "domain": "deliveroo.co.uk",
     "from": "CAUTION",

@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "aa.com:2026-12-31T13:08:44.343Z:access:NO_DATA",
+        "evidence_id": "aa.com:2027-01-01T13:41:22.359Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2026-12-31T13:08:44.343Z",
+        "checked_at": "2027-01-01T13:41:22.359Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "aa.com:2026-12-31T13:08:44.343Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "aa.com:2027-01-01T13:41:22.359Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2026-12-31T13:08:44.343Z",
+        "checked_at": "2027-01-01T13:41:22.359Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "aa.com:2026-12-31T13:08:44.343Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "aa.com:2027-01-01T13:41:22.359Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2026-12-31T13:08:44.343Z",
+        "checked_at": "2027-01-01T13:41:22.359Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2026-12-31T13:08:44.323Z",
+      "feed_checked_at": "2027-01-01T13:41:22.336Z",
       "listed_on": [],
-      "domain_age_days": 10590,
+      "domain_age_days": 10591,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/aa.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2026-12-31T13:08:44.343Z",
+    "generated_at": "2027-01-01T13:41:22.359Z",
     "signature": null,
-    "expires_at": "2027-01-01T13:08:44.343Z"
+    "expires_at": "2027-01-02T13:41:22.359Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "xFY_ggG9tpSblnfhlYETjYcF11B7-BUToVwJRBJGGB0y1BegeipSV13QhDFgPP4proLgYyW5-DA40d-j6ZmFBg",
-    "generated_at": "2026-12-31T13:08:44.343Z",
-    "expires_at": "2027-01-01T13:08:44.343Z"
+    "sig": "NtGMcbLkhDXqFpMu6OcSrd5s4jfXqG0zwV2-CkhoBDIQs2aF8XbYfRc_Tt2AEFCGGeeVRcCGbhag53LdjD3HAA",
+    "generated_at": "2027-01-01T13:41:22.359Z",
+    "expires_at": "2027-01-02T13:41:22.359Z"
   }
 }
