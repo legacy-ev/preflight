@@ -10,27 +10,27 @@
         "code": "NO_DATA",
         "severity": "caution",
         "text": "No homepage scan is available; retry after permission and access are available.",
-        "evidence_id": "starbucks.com:2027-01-01T13:41:22.359Z:access:NO_DATA",
+        "evidence_id": "starbucks.com:2027-01-02T12:15:47.633Z:access:NO_DATA",
         "source": "preflight_scan",
-        "checked_at": "2027-01-01T13:41:22.359Z",
+        "checked_at": "2027-01-02T12:15:47.633Z",
         "ttl_seconds": 86400
       },
       {
         "code": "DATA_INCOMPLETE",
         "severity": "caution",
         "text": "Required scan coverage is incomplete or unavailable.",
-        "evidence_id": "starbucks.com:2027-01-01T13:41:22.359Z:safety:DATA_INCOMPLETE",
+        "evidence_id": "starbucks.com:2027-01-02T12:15:47.633Z:safety:DATA_INCOMPLETE",
         "source": "preflight_scan",
-        "checked_at": "2027-01-01T13:41:22.359Z",
+        "checked_at": "2027-01-02T12:15:47.633Z",
         "ttl_seconds": 3600
       },
       {
         "code": "INDEPENDENT_SAFETY_UNVERIFIED",
         "severity": "caution",
         "text": "Independent safety agreement is unavailable; a clean heuristic scan alone cannot establish GO.",
-        "evidence_id": "starbucks.com:2027-01-01T13:41:22.359Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
+        "evidence_id": "starbucks.com:2027-01-02T12:15:47.633Z:safety:INDEPENDENT_SAFETY_UNVERIFIED",
         "source": "preflight_scan",
-        "checked_at": "2027-01-01T13:41:22.359Z",
+        "checked_at": "2027-01-02T12:15:47.633Z",
         "ttl_seconds": 3600
       }
     ],
@@ -46,9 +46,9 @@
     },
     "safety": {
       "feed_status": "ok",
-      "feed_checked_at": "2027-01-01T13:41:22.336Z",
+      "feed_checked_at": "2027-01-02T12:15:47.615Z",
       "listed_on": [],
-      "domain_age_days": 12121,
+      "domain_age_days": 12122,
       "lookalike_of": null,
       "injection_findings": []
     },
@@ -70,15 +70,15 @@
       "retry": "/preflight/api/v1/preflight/starbucks.com.json"
     },
     "ruleset_version": "0.1.0-static.3",
-    "generated_at": "2027-01-01T13:41:22.359Z",
+    "generated_at": "2027-01-02T12:15:47.633Z",
     "signature": null,
-    "expires_at": "2027-01-02T13:41:22.359Z"
+    "expires_at": "2027-01-03T12:15:47.633Z"
   },
   "signature": {
     "alg": "ed25519",
     "kid": "preflight-2026-10",
-    "sig": "gWoGunVHfKs6NvtaTfvYfSjEWH7RtUp851BffxoFs1Yz9JiG8LK9PhO-ym42kbu-KwZIYxaE0hR3FbSucqseBw",
-    "generated_at": "2027-01-01T13:41:22.359Z",
-    "expires_at": "2027-01-02T13:41:22.359Z"
+    "sig": "cfv5TcrcJdqeyPBSDJ8QFMOWw7SIipcUTfP1xP_sKRA61awf1hKsf4E3hGLZK3vroXSocZChbdA2AWdh54mICQ",
+    "generated_at": "2027-01-02T12:15:47.633Z",
+    "expires_at": "2027-01-03T12:15:47.633Z"
   }
 }

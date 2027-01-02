@@ -1,30 +1,30 @@
 {
   "domain": "asda.com",
   "scanner_version": "0.1.0",
-  "checked_at": "2027-01-01T13:41:22.359Z",
+  "checked_at": "2027-01-02T12:15:47.633Z",
   "scanned": false,
   "signed_requests": true,
   "safety": {
-    "checked_at": "2027-01-01T13:41:22.359Z",
+    "checked_at": "2027-01-02T12:15:47.633Z",
     "ttl_seconds": 3600,
     "complete": false,
     "independently_verified": false,
     "feed_status": "ok",
     "listed_on": [],
     "findings": [],
-    "domain_age_days": 10409,
+    "domain_age_days": 10410,
     "lookalike_of": null,
     "rdap": {
       "status": "ok",
       "http_status": 200,
-      "domain_age_days": 10409,
-      "checked_at": "2027-01-01T13:41:22.359Z"
+      "domain_age_days": 10410,
+      "checked_at": "2027-01-02T12:15:47.633Z"
     },
-    "feed_checked_at": "2027-01-01T13:41:22.336Z",
+    "feed_checked_at": "2027-01-02T12:15:47.615Z",
     "listings": []
   },
   "access": {
-    "checked_at": "2027-01-01T13:41:22.359Z",
+    "checked_at": "2027-01-02T12:15:47.633Z",
     "ttl_seconds": 86400,
     "complete": false,
     "status": 302,
@@ -106,7 +106,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 33,
+        "latency_ms": 24,
         "headers": {
           "content-type": {
             "value": "text/html; charset=UTF-8",
@@ -117,7 +117,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a731f3604a1a0c41-DFW",
+            "value": "a739b4533a60f857-IAD",
             "untrusted_evidence": true
           }
         }
@@ -130,7 +130,7 @@
       "challenge": false,
       "block_page": false,
       "truncated": false,
-      "latency_ms": 170,
+      "latency_ms": 109,
       "headers": {
         "content-type": {
           "value": "text/plain; charset=utf-8",
@@ -141,7 +141,7 @@
           "untrusted_evidence": true
         },
         "cf-ray": {
-          "value": "a731f359bf770c41-DFW",
+          "value": "a739b44ccb38f857-IAD",
           "untrusted_evidence": true
         }
       }
@@ -160,7 +160,7 @@
     "request_count": 2
   },
   "route": {
-    "checked_at": "2027-01-01T13:41:22.359Z",
+    "checked_at": "2027-01-02T12:15:47.633Z",
     "ttl_seconds": 86400,
     "complete": false,
     "routes": [],
@@ -168,13 +168,13 @@
     "schema_org_product": false
   },
   "tos": {
-    "checked_at": "2027-01-01T13:41:22.359Z",
+    "checked_at": "2027-01-02T12:15:47.633Z",
     "ttl_seconds": 604800,
     "class": "unknown",
     "classification": "not yet classified"
   },
   "outcomes": {
-    "checked_at": "2027-01-01T13:41:22.359Z",
+    "checked_at": "2027-01-02T12:15:47.633Z",
     "ttl_seconds": 86400,
     "sample_size_7d": 7,
     "sample_size_30d": 29,
@@ -192,7 +192,7 @@
       "intent": "read",
       "route_used": "browser",
       "result": "failed",
-      "attempted_at": "2027-01-01T13:41:22.359Z",
+      "attempted_at": "2027-01-02T12:15:47.633Z",
       "reporter": {
         "operator": "preflight",
         "agent_family": "preflight-synthetic",
@@ -202,10 +202,10 @@
       "signed_requests": true
     }
   ],
-  "finished_at": "2027-01-01T13:43:08.479Z",
+  "finished_at": "2027-01-02T12:18:11.925Z",
   "outcomes_by_intent": {
     "read": {
-      "checked_at": "2027-01-01T13:41:22.359Z",
+      "checked_at": "2027-01-02T12:15:47.633Z",
       "ttl_seconds": 86400,
       "sample_size_7d": 7,
       "sample_size_30d": 29,
@@ -220,8 +220,8 @@
   },
   "retained_safety_reasons": [],
   "evidence": {
-    "asda.com:2027-01-01T13:41:22.359Z:access:NO_DATA": {
-      "checked_at": "2027-01-01T13:41:22.359Z",
+    "asda.com:2027-01-02T12:15:47.633Z:access:NO_DATA": {
+      "checked_at": "2027-01-02T12:15:47.633Z",
       "ttl_seconds": 86400,
       "complete": false,
       "status": 302,
@@ -303,7 +303,7 @@
           "challenge": false,
           "block_page": false,
           "truncated": false,
-          "latency_ms": 33,
+          "latency_ms": 24,
           "headers": {
             "content-type": {
               "value": "text/html; charset=UTF-8",
@@ -314,7 +314,7 @@
               "untrusted_evidence": true
             },
             "cf-ray": {
-              "value": "a731f3604a1a0c41-DFW",
+              "value": "a739b4533a60f857-IAD",
               "untrusted_evidence": true
             }
           }
@@ -327,7 +327,7 @@
         "challenge": false,
         "block_page": false,
         "truncated": false,
-        "latency_ms": 170,
+        "latency_ms": 109,
         "headers": {
           "content-type": {
             "value": "text/plain; charset=utf-8",
@@ -338,7 +338,7 @@
             "untrusted_evidence": true
           },
           "cf-ray": {
-            "value": "a731f359bf770c41-DFW",
+            "value": "a739b44ccb38f857-IAD",
             "untrusted_evidence": true
           }
         }
@@ -356,42 +356,42 @@
       "pay_per_crawl": null,
       "request_count": 2
     },
-    "asda.com:2027-01-01T13:41:22.359Z:safety:DATA_INCOMPLETE": {
-      "checked_at": "2027-01-01T13:41:22.359Z",
+    "asda.com:2027-01-02T12:15:47.633Z:safety:DATA_INCOMPLETE": {
+      "checked_at": "2027-01-02T12:15:47.633Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 10409,
+      "domain_age_days": 10410,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 10409,
-        "checked_at": "2027-01-01T13:41:22.359Z"
+        "domain_age_days": 10410,
+        "checked_at": "2027-01-02T12:15:47.633Z"
       },
-      "feed_checked_at": "2027-01-01T13:41:22.336Z",
+      "feed_checked_at": "2027-01-02T12:15:47.615Z",
       "listings": []
     },
-    "asda.com:2027-01-01T13:41:22.359Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
-      "checked_at": "2027-01-01T13:41:22.359Z",
+    "asda.com:2027-01-02T12:15:47.633Z:safety:INDEPENDENT_SAFETY_UNVERIFIED": {
+      "checked_at": "2027-01-02T12:15:47.633Z",
       "ttl_seconds": 3600,
       "complete": false,
       "independently_verified": false,
       "feed_status": "ok",
       "listed_on": [],
       "findings": [],
-      "domain_age_days": 10409,
+      "domain_age_days": 10410,
       "lookalike_of": null,
       "rdap": {
         "status": "ok",
         "http_status": 200,
-        "domain_age_days": 10409,
-        "checked_at": "2027-01-01T13:41:22.359Z"
+        "domain_age_days": 10410,
+        "checked_at": "2027-01-02T12:15:47.633Z"
       },
-      "feed_checked_at": "2027-01-01T13:41:22.336Z",
+      "feed_checked_at": "2027-01-02T12:15:47.615Z",
       "listings": []
     }
   }
